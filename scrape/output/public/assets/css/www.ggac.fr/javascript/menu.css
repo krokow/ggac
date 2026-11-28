@@ -1,0 +1,67 @@
+#nav {padding:0px; margin: 0px 0px 0px 120px; list-style:none; font: 12px Verdana, Arial, Helvetica, sans-serif; position:relative; z-index:2; height:36px;}
+
+#nav .titre {padding-left:10px; font-size: 16px; color:#000099; font-weight:normal; margin-left:0px; cursor:pointer;}
+
+#nav .titre:hover{color:#fff; background-color:#990000;}
+
+#nav ul {padding:0; margin:0; float:left; list-style:none; background-color:#FFF; background-image:url(../images/menu.gif); background-repeat:repeat-y; border-top:1px solid #fff;}
+
+#nav li {float:left; list-style-image:none; margin-left:0px;}
+
+#nav li li {float:none; border-left:1px solid #fff; border-right:1px solid #666;}
+
+#nav li.last {border-bottom:1px solid #666;}
+
+#nav li.actif {display:block; float:left; color:#990000; height:36px; padding:0 25px 0 15px; line-height:36px; text-decoration:none; white-space:nowrap; font-size: 16px; margin-left:0px;}
+
+#nav li a li {float:left;}
+
+#nav li a {display:block; float:left; color:#fff; height:36px;  padding:0 25px 0 5px; line-height:36px; text-decoration:none; white-space:nowrap;}
+
+#nav li a.down {background:url(../images/down.gif) no-repeat right center;}
+
+#nav li li a {display:block; height:20px; line-height:20px; float:none; padding:0 25px 0 5px; font-weight:normal; letter-spacing:1px;}
+
+#nav li li a.fly {background:url(../images/fly.gif) no-repeat right center;}
+
+#nav li:hover {position:relative; z-index:300;}
+
+#nav a:hover {position:relative; z-index:300; color:#633; border:0;}
+
+#nav li li a {color:#990000;}
+
+#nav li li a:hover {color:#fff; background-color:#990000;}
+
+#nav :hover ul {left:0; top:33px; z-index:500;}
+
+#nav ul {position:absolute; left:-9999px; top:-9999px;}
+
+* html #nav ul {width:2px;}
+
+#nav li:hover li:hover > ul {left:-5px; margin-left:100%; top:-1px; z-index:500;}
+
+#nav li:hover > ul ul {position:absolute; left:-9999px; top:-9999px; width:auto; }
+
+#nav li:hover > a {color:#fff; background-color:#990000;}
+
+#nav li li:hover > a {color:#fff; background-color:#990000;}
+
+#nav a:hover a:hover ul,
+
+#nav a:hover a:hover a:hover ul,
+
+#nav a:hover a:hover a:hover a:hover ul,
+
+#nav a:hover a:hover a:hover a:hover a:hover ul
+
+{left:100%; margin-left:-5px; top:-1px;}
+
+#nav a:hover ul ul,
+
+#nav a:hover a:hover ul ul,
+
+#nav a:hover a:hover a:hover ul ul,
+
+#nav a:hover a:hover a:hover a:hover ul ul
+
+{position:absolute; left:-9999px; top:-9999px;}

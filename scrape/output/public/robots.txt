@@ -1,0 +1,15 @@
+Sitemap: https://www.ggac.fr/sitemap.xml
+
+User-agent: *
+
+Disallow: /fckeditor/
+
+Disallow: /graphique/
+
+Disallow: /admin.php
+
+Disallow: /erreur.php
+
+Disallow: /maintenance.php
+
+Disallow: /membres.php

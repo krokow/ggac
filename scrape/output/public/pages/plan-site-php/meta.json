@@ -1,0 +1,2748 @@
+{
+  "url": "https://www.ggac.fr/plan_site.php",
+  "title": "Plan du site - Groupe des Généalogistes Amateurs du Cambrésis",
+  "charset": "UTF-8",
+  "doctype": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\">",
+  "meta": {
+    "robots": "index,follow",
+    "googlebot": "index,follow",
+    "description": "",
+    "keywords": "",
+    "category": "association",
+    "classification": "généalogie",
+    "distribution": "global",
+    "Updated": "monthly",
+    "rating": "Groupe des Généalogiste Amateurs du Cambrésis",
+    "author": "Raphaël WIART",
+    "url": "https://www.ggac.fr",
+    "owner": "https://www.ggac.fr",
+    "revisit-after": "30 days",
+    "MSSmartTagsPreventParsing": "true",
+    "icbm": "50.19115 , 3.26163",
+    "audience": "all",
+    "identifier": "https://www.ggac.fr",
+    "identifier-url": "https://www.ggac.fr",
+    "publisher": "Groupe des Généalogiste Amateurs du Cambrésis",
+    "rights": "© 2002-2026 G.G.A.C. et Raphaël WIART",
+    "copyright": "© 2002-2026 G.G.A.C. et Raphaël WIART",
+    "creation_date": "01/01/2002",
+    "content-langage": "fr",
+    "departement": "nord",
+    "region": "nord-pas de calais",
+    "pays": "france"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Plan du site"
+    },
+    {
+      "level": 2,
+      "text": "L'association"
+    },
+    {
+      "level": 2,
+      "text": "Publications"
+    },
+    {
+      "level": 2,
+      "text": "Bibliothèque"
+    },
+    {
+      "level": 2,
+      "text": "Divers"
+    },
+    {
+      "level": 2,
+      "text": "Contacts"
+    },
+    {
+      "level": 2,
+      "text": "Hors-rubrique"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.ggac.fr/plan_site.php#null",
+      "rawHref": "#null",
+      "text": "J'accepte",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.ggac.fr/mentions_cookies.php",
+      "rawHref": "https://www.ggac.fr/mentions_cookies.php",
+      "text": "En savoir plus",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php",
+      "rawHref": "index.php",
+      "text": "Accueil"
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "agenda.php",
+      "text": "Agenda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=3",
+      "rawHref": "index.php?page=3",
+      "text": "Présentation"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=53",
+      "rawHref": "index.php?page=53",
+      "text": "Assemblée générale 2025"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=142",
+      "rawHref": "index.php?page=142",
+      "text": "Scaldobrésia 2025"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=106",
+      "rawHref": "index.php?page=106",
+      "text": "Retraite et bénévolat"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=4",
+      "rawHref": "index.php?page=4",
+      "text": "Zone d'action"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=5",
+      "rawHref": "index.php?page=5",
+      "text": "Adhésion"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=6",
+      "rawHref": "index.php?page=6",
+      "text": "Conseil d'administration"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=7",
+      "rawHref": "index.php?page=7",
+      "text": "Membres fondateurs"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=8",
+      "rawHref": "index.php?page=8",
+      "text": "Membres donateurs"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=62",
+      "rawHref": "index.php?page=62",
+      "text": "Nouvelles publications"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=9",
+      "rawHref": "index.php?page=9",
+      "text": "Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=10",
+      "rawHref": "index.php?page=10",
+      "text": "Farda n° 1 à 10"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=11",
+      "rawHref": "index.php?page=11",
+      "text": "Farda n° 11 à 20"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=12",
+      "rawHref": "index.php?page=12",
+      "text": "Farda n° 21 à 30"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=13",
+      "rawHref": "index.php?page=13",
+      "text": "Farda n° 31 à 40"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=14",
+      "rawHref": "index.php?page=14",
+      "text": "Farda n° 41 à 50"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=15",
+      "rawHref": "index.php?page=15",
+      "text": "Farda n° 51 à 60"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=74",
+      "rawHref": "index.php?page=74",
+      "text": "Farda n° 61 à 70"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=97",
+      "rawHref": "index.php?page=97",
+      "text": "Farda n° 71 à 80"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=112",
+      "rawHref": "index.php?page=112",
+      "text": "Farda n° 81 à 90"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=136",
+      "rawHref": "index.php?page=136",
+      "text": "Farda n° 91 à 100"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=144",
+      "rawHref": "index.php?page=144",
+      "text": "Farda n° 101 à 110"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=16",
+      "rawHref": "index.php?page=16",
+      "text": "Questions des membres"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=17",
+      "rawHref": "index.php?page=17",
+      "text": "Questions des Farda n° 1 à 10"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=18",
+      "rawHref": "index.php?page=18",
+      "text": "Questions des Farda n° 11 à 20"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=19",
+      "rawHref": "index.php?page=19",
+      "text": "Questions des Farda n° 21 à 30"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=20",
+      "rawHref": "index.php?page=20",
+      "text": "Questions des Farda n° 31 à 40"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=21",
+      "rawHref": "index.php?page=21",
+      "text": "Questions des Farda n° 41 à 50"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=22",
+      "rawHref": "index.php?page=22",
+      "text": "Questions des Farda n° 51 à 60"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=75",
+      "rawHref": "index.php?page=75",
+      "text": "Questions des Farda n° 61 à 70"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=98",
+      "rawHref": "index.php?page=98",
+      "text": "Questions des Farda n° 71 à 80"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=113",
+      "rawHref": "index.php?page=113",
+      "text": "Questions des Farda n° 81 à 90"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=137",
+      "rawHref": "index.php?page=137",
+      "text": "Questions des Farda n° 91 à 100"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=145",
+      "rawHref": "index.php?page=145",
+      "text": "Questions des Farda n° 101 à 110"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=23",
+      "rawHref": "index.php?page=23",
+      "text": "Éditions du G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=24",
+      "rawHref": "index.php?page=24",
+      "text": "Généalogies du Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=25",
+      "rawHref": "index.php?page=25",
+      "text": "Fardes cambrésiennes"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=26",
+      "rawHref": "index.php?page=26",
+      "text": "Dictionnaires des familles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=76",
+      "rawHref": "index.php?page=76",
+      "text": "Anneux"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=30",
+      "rawHref": "index.php?page=30",
+      "text": "Awoingt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=122",
+      "rawHref": "index.php?page=122",
+      "text": "Banteux"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=124",
+      "rawHref": "index.php?page=124",
+      "text": "Bantouzelle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=105",
+      "rawHref": "index.php?page=105",
+      "text": "Baralle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=27",
+      "rawHref": "index.php?page=27",
+      "text": "Beaumont-en-Cis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=28",
+      "rawHref": "index.php?page=28",
+      "text": "Beauvois-en-Cis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=31",
+      "rawHref": "index.php?page=31",
+      "text": "Bertry"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=135",
+      "rawHref": "index.php?page=135",
+      "text": "Béthencourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=103",
+      "rawHref": "index.php?page=103",
+      "text": "Bévillers"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=88",
+      "rawHref": "index.php?page=88",
+      "text": "Blécourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=32",
+      "rawHref": "index.php?page=32",
+      "text": "Bourlon"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=92",
+      "rawHref": "index.php?page=92",
+      "text": "Boursies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=131",
+      "rawHref": "index.php?page=131",
+      "text": "Boussières-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=120",
+      "rawHref": "index.php?page=120",
+      "text": "Briastre"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=99",
+      "rawHref": "index.php?page=99",
+      "text": "Buissy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=84",
+      "rawHref": "index.php?page=84",
+      "text": "Cagnoncles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=79",
+      "rawHref": "index.php?page=79",
+      "text": "Cantaing-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=33",
+      "rawHref": "index.php?page=33",
+      "text": "Cattenières"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=116",
+      "rawHref": "index.php?page=116",
+      "text": "Caudry"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=114",
+      "rawHref": "index.php?page=114",
+      "text": "Cauroir"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=123",
+      "rawHref": "index.php?page=123",
+      "text": "Dehéries"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=86",
+      "rawHref": "index.php?page=86",
+      "text": "Doignies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=110",
+      "rawHref": "index.php?page=110",
+      "text": "Épinoy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=90",
+      "rawHref": "index.php?page=90",
+      "text": "Escaudœuvres"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=119",
+      "rawHref": "index.php?page=119",
+      "text": "Esnes"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=139",
+      "rawHref": "index.php?page=139",
+      "text": "Estourmel"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=34",
+      "rawHref": "index.php?page=34",
+      "text": "Estrun"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=109",
+      "rawHref": "index.php?page=109",
+      "text": "Eswars"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=63",
+      "rawHref": "index.php?page=63",
+      "text": "Flesquières"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=35",
+      "rawHref": "index.php?page=35",
+      "text": "Fontaine-au-Pire"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=69",
+      "rawHref": "index.php?page=69",
+      "text": "Fontaine-Notre-Dame"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=132",
+      "rawHref": "index.php?page=132",
+      "text": "Gonnelieu"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=36",
+      "rawHref": "index.php?page=36",
+      "text": "Gouy-Saint-André"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=130",
+      "rawHref": "index.php?page=130",
+      "text": "Graincourt-lès-Havrincourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=117",
+      "rawHref": "index.php?page=117",
+      "text": "Hendecourt-lès-Cagnicourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=96",
+      "rawHref": "index.php?page=96",
+      "text": "Hermies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=65",
+      "rawHref": "index.php?page=65",
+      "text": "Honnechy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=138",
+      "rawHref": "index.php?page=138",
+      "text": "Honnecourt-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=29",
+      "rawHref": "index.php?page=29",
+      "text": "Inchy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=71",
+      "rawHref": "index.php?page=71",
+      "text": "Inchy-en-Artois"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=102",
+      "rawHref": "index.php?page=102",
+      "text": "Iwuy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=67",
+      "rawHref": "index.php?page=67",
+      "text": "Lebucquière"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=141",
+      "rawHref": "index.php?page=141",
+      "text": "Maretz"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=94",
+      "rawHref": "index.php?page=94",
+      "text": "Marquion"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=93",
+      "rawHref": "index.php?page=93",
+      "text": "Masnières"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=87",
+      "rawHref": "index.php?page=87",
+      "text": "Maurois"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=66",
+      "rawHref": "index.php?page=66",
+      "text": "Mœuvres"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=128",
+      "rawHref": "index.php?page=128",
+      "text": "Naves"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=60",
+      "rawHref": "index.php?page=60",
+      "text": "Niergnies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=73",
+      "rawHref": "index.php?page=73",
+      "text": "Noyelles-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=121",
+      "rawHref": "index.php?page=121",
+      "text": "Ors"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=101",
+      "rawHref": "index.php?page=101",
+      "text": "Pronville-en-Artois"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=37",
+      "rawHref": "index.php?page=37",
+      "text": "Proville"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=78",
+      "rawHref": "index.php?page=78",
+      "text": "Quéant"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=80",
+      "rawHref": "index.php?page=80",
+      "text": "Raillencourt-Sainte-Olle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=61",
+      "rawHref": "index.php?page=61",
+      "text": "Ramillies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=140",
+      "rawHref": "index.php?page=140",
+      "text": "Reumont"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=127",
+      "rawHref": "index.php?page=127",
+      "text": "Ribécourt-la-Tour"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=118",
+      "rawHref": "index.php?page=118",
+      "text": "Rieux-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=89",
+      "rawHref": "index.php?page=89",
+      "text": "Rumilly-en-Cis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=81",
+      "rawHref": "index.php?page=81",
+      "text": "Sailly-lez-Cambrai"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=38",
+      "rawHref": "index.php?page=38",
+      "text": "Sains-lès-Marquion"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=133",
+      "rawHref": "index.php?page=133",
+      "text": "Saint-Hilaire-lez-Cambrai"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=134",
+      "rawHref": "index.php?page=134",
+      "text": "Saint-Vaast-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=82",
+      "rawHref": "index.php?page=82",
+      "text": "Sancourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=107",
+      "rawHref": "index.php?page=107",
+      "text": "Sauchy-Cauchy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=108",
+      "rawHref": "index.php?page=108",
+      "text": "Sauchy-Lestrée"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=91",
+      "rawHref": "index.php?page=91",
+      "text": "Séranvillers-Forenville"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=70",
+      "rawHref": "index.php?page=70",
+      "text": "Thun-l'Évêque"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=39",
+      "rawHref": "index.php?page=39",
+      "text": "Thun-Saint-Martin"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=72",
+      "rawHref": "index.php?page=72",
+      "text": "Trescault"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=115",
+      "rawHref": "index.php?page=115",
+      "text": "Troisvilles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=68",
+      "rawHref": "index.php?page=68",
+      "text": "Vélu"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=104",
+      "rawHref": "index.php?page=104",
+      "text": "Viesly"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=40",
+      "rawHref": "index.php?page=40",
+      "text": "Villers-en-Cauchies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=126",
+      "rawHref": "index.php?page=126",
+      "text": "Villers-Guislain"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=111",
+      "rawHref": "index.php?page=111",
+      "text": "Villers-lès-Cagnicourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=125",
+      "rawHref": "index.php?page=125",
+      "text": "Villers-Plouich"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=77",
+      "rawHref": "index.php?page=77",
+      "text": "Wambaix"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=41",
+      "rawHref": "index.php?page=41",
+      "text": "Bulletins et revues"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=42",
+      "rawHref": "index.php?page=42",
+      "text": "Contrats de mariage et autres..."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=55",
+      "rawHref": "index.php?page=55",
+      "text": "Catalogue"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=85",
+      "rawHref": "index.php?page=85",
+      "text": "Archives en ligne"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=47",
+      "rawHref": "index.php?page=47",
+      "text": "Armorial"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=59",
+      "rawHref": "index.php?page=59",
+      "text": "Pairies du Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=48",
+      "rawHref": "index.php?page=48",
+      "text": "Paroisses de Cambrai"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=58",
+      "rawHref": "index.php?page=58",
+      "text": "Carte de CASSINI"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=49",
+      "rawHref": "index.php?page=49",
+      "text": "Revue des revues"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=51",
+      "rawHref": "index.php?page=51",
+      "text": "Liens utiles"
+    },
+    {
+      "href": "https://www.ggac.fr/contacts.php",
+      "rawHref": "contacts.php",
+      "text": "Nous écrire"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=56",
+      "rawHref": "index.php?page=56",
+      "text": "Coordonnées"
+    },
+    {
+      "href": "https://www.ggac.fr/identification.php",
+      "rawHref": "identification.php",
+      "text": "Espace membre"
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Agenda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=5",
+      "rawHref": "https://www.ggac.fr/index.php?page=5",
+      "text": "Adhésion"
+    },
+    {
+      "href": "https://www.ggac.fr/fichiers/file/tarifs_publications.pdf",
+      "rawHref": "https://www.ggac.fr/fichiers/file/tarifs_publications.pdf",
+      "text": "Tarifs",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.ggac.fr/fichiers/file/commande.pdf",
+      "rawHref": "https://www.ggac.fr/fichiers/file/commande.pdf",
+      "text": "Commande",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.ggac.fr/rss.xml",
+      "rawHref": "rss.xml",
+      "text": "Flux RSS"
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Plus de détails..."
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Plus de détails..."
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Plus de détails..."
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Plus de détails..."
+    },
+    {
+      "href": "https://www.ggac.fr/agenda.php",
+      "rawHref": "https://www.ggac.fr/agenda.php",
+      "text": "Agenda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=3",
+      "rawHref": "https://www.ggac.fr/index.php?page=3",
+      "text": "Présentation du G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=53",
+      "rawHref": "https://www.ggac.fr/index.php?page=53",
+      "text": "Rapport moral de l'assemblée générale 2025"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=142",
+      "rawHref": "https://www.ggac.fr/index.php?page=142",
+      "text": "6e congrès européen de Généalogie et d'Histoire locale \"Scaldobrésia 2025\""
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=106",
+      "rawHref": "https://www.ggac.fr/index.php?page=106",
+      "text": "Reconnaissance du bénévolat au G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=4",
+      "rawHref": "https://www.ggac.fr/index.php?page=4",
+      "text": "Zone d'action"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=5",
+      "rawHref": "https://www.ggac.fr/index.php?page=5",
+      "text": "Adhérer au G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=6",
+      "rawHref": "https://www.ggac.fr/index.php?page=6",
+      "text": "Conseil d'administration"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=7",
+      "rawHref": "https://www.ggac.fr/index.php?page=7",
+      "text": "Membres fondateurs"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=8",
+      "rawHref": "https://www.ggac.fr/index.php?page=8",
+      "text": "Membres donateurs"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=62",
+      "rawHref": "https://www.ggac.fr/index.php?page=62",
+      "text": "Nouvelles publications"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=9",
+      "rawHref": "https://www.ggac.fr/index.php?page=9",
+      "text": "Farda, bulletin interne d'informations"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=10",
+      "rawHref": "https://www.ggac.fr/index.php?page=10",
+      "text": "Sommaire des numéros 1 à 10 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=11",
+      "rawHref": "https://www.ggac.fr/index.php?page=11",
+      "text": "Sommaire des numéros 11 à 20 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=12",
+      "rawHref": "https://www.ggac.fr/index.php?page=12",
+      "text": "Sommaire des numéros 21 à 30 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=13",
+      "rawHref": "https://www.ggac.fr/index.php?page=13",
+      "text": "Sommaire des numéros 31 à 40 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=14",
+      "rawHref": "https://www.ggac.fr/index.php?page=14",
+      "text": "Sommaire des numéros 41 à 50 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=15",
+      "rawHref": "https://www.ggac.fr/index.php?page=15",
+      "text": "Sommaire des numéros 51 à 60 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=74",
+      "rawHref": "https://www.ggac.fr/index.php?page=74",
+      "text": "Sommaire des numéros 61 à 70 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=97",
+      "rawHref": "https://www.ggac.fr/index.php?page=97",
+      "text": "Sommaire des numéros 71 à 80 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=112",
+      "rawHref": "https://www.ggac.fr/index.php?page=112",
+      "text": "Sommaire des numéros 81 à 90 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=136",
+      "rawHref": "https://www.ggac.fr/index.php?page=136",
+      "text": "Sommaire des numéros 91 à 100 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=144",
+      "rawHref": "https://www.ggac.fr/index.php?page=144",
+      "text": "Sommaire des numéros 101 à 110 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=16",
+      "rawHref": "https://www.ggac.fr/index.php?page=16",
+      "text": "Questions parues dans Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=17",
+      "rawHref": "https://www.ggac.fr/index.php?page=17",
+      "text": "Questions parues dans les numéros 1 à 10 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=18",
+      "rawHref": "https://www.ggac.fr/index.php?page=18",
+      "text": "Questions parues dans les numéros 11 à 20 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=19",
+      "rawHref": "https://www.ggac.fr/index.php?page=19",
+      "text": "Questions parues dans les numéros 21 à 30 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=20",
+      "rawHref": "https://www.ggac.fr/index.php?page=20",
+      "text": "Questions parues dans les numéros 31 à 40 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=21",
+      "rawHref": "https://www.ggac.fr/index.php?page=21",
+      "text": "Questions parues dans les numéros 41 à 50 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=22",
+      "rawHref": "https://www.ggac.fr/index.php?page=22",
+      "text": "Questions parues dans les numéros 51 à 60 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=75",
+      "rawHref": "https://www.ggac.fr/index.php?page=75",
+      "text": "Questions parues dans les numéros 61 à 70 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=98",
+      "rawHref": "https://www.ggac.fr/index.php?page=98",
+      "text": "Questions parues dans les numéros 71 à 80 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=113",
+      "rawHref": "https://www.ggac.fr/index.php?page=113",
+      "text": "Questions parues dans les numéros 81 à 90 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=137",
+      "rawHref": "https://www.ggac.fr/index.php?page=137",
+      "text": "Questions parues dans les numéros 91 à 100 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=145",
+      "rawHref": "https://www.ggac.fr/index.php?page=145",
+      "text": "Questions parues dans les numéros 101 à 110 de Farda"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=23",
+      "rawHref": "https://www.ggac.fr/index.php?page=23",
+      "text": "Les éditions du G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=24",
+      "rawHref": "https://www.ggac.fr/index.php?page=24",
+      "text": "Les généalogies du Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=25",
+      "rawHref": "https://www.ggac.fr/index.php?page=25",
+      "text": "Les fardes cambrésiennes"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=26",
+      "rawHref": "https://www.ggac.fr/index.php?page=26",
+      "text": "Les dictionnaires des familles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=76",
+      "rawHref": "https://www.ggac.fr/index.php?page=76",
+      "text": "Dictionnaire des familles d'Anneux"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=30",
+      "rawHref": "https://www.ggac.fr/index.php?page=30",
+      "text": "Dictionnaire des familles d'Awoingt (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=122",
+      "rawHref": "https://www.ggac.fr/index.php?page=122",
+      "text": "Dictionnaire des familles de Banteux"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=124",
+      "rawHref": "https://www.ggac.fr/index.php?page=124",
+      "text": "Dictionnaire des familles de Bantouzelle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=105",
+      "rawHref": "https://www.ggac.fr/index.php?page=105",
+      "text": "Dictionnaire des familles de Baralle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=27",
+      "rawHref": "https://www.ggac.fr/index.php?page=27",
+      "text": "Dictionnaire des familles de Beaumont-en-Cambrésis (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=28",
+      "rawHref": "https://www.ggac.fr/index.php?page=28",
+      "text": "Dictionnaire des familles de Beauvois-en-Cambrésis (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=31",
+      "rawHref": "https://www.ggac.fr/index.php?page=31",
+      "text": "Dictionnaire des familles de Bertry (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=135",
+      "rawHref": "https://www.ggac.fr/index.php?page=135",
+      "text": "Dictionnaire des familles de Béthencourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=103",
+      "rawHref": "https://www.ggac.fr/index.php?page=103",
+      "text": "Dictionnaire des familles de Bévillers"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=88",
+      "rawHref": "https://www.ggac.fr/index.php?page=88",
+      "text": "Dictionnaire des familles de Blécourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=32",
+      "rawHref": "https://www.ggac.fr/index.php?page=32",
+      "text": "Dictionnaire des familles de Bourlon (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=92",
+      "rawHref": "https://www.ggac.fr/index.php?page=92",
+      "text": "Dictionnaire des familles de Boursies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=131",
+      "rawHref": "https://www.ggac.fr/index.php?page=131",
+      "text": "Dictionnaire des familles de Boussières-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=120",
+      "rawHref": "https://www.ggac.fr/index.php?page=120",
+      "text": "Dictionnaire des familles de Briastre"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=99",
+      "rawHref": "https://www.ggac.fr/index.php?page=99",
+      "text": "Dictionnaire des familles de Buissy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=84",
+      "rawHref": "https://www.ggac.fr/index.php?page=84",
+      "text": "Dictionnaire des familles de Cagnoncles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=79",
+      "rawHref": "https://www.ggac.fr/index.php?page=79",
+      "text": "Dictionnaire des familles de Cantaing-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=33",
+      "rawHref": "https://www.ggac.fr/index.php?page=33",
+      "text": "Dictionnaire des familles de Cattenières (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=116",
+      "rawHref": "https://www.ggac.fr/index.php?page=116",
+      "text": "Dictionnaire des familles de Caudry"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=114",
+      "rawHref": "https://www.ggac.fr/index.php?page=114",
+      "text": "Dictionnaire des familles de Cauroir"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=123",
+      "rawHref": "https://www.ggac.fr/index.php?page=123",
+      "text": "Dictionnaire des familles de Dehéries"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=86",
+      "rawHref": "https://www.ggac.fr/index.php?page=86",
+      "text": "Dictionnaire des familles de Doignies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=110",
+      "rawHref": "https://www.ggac.fr/index.php?page=110",
+      "text": "Dictionnaire des familles d'Épinoy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=90",
+      "rawHref": "https://www.ggac.fr/index.php?page=90",
+      "text": "Dictionnaire des familles d'Escaudœuvres (3e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=119",
+      "rawHref": "https://www.ggac.fr/index.php?page=119",
+      "text": "Dictionnaire des familles d'Esnes"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=139",
+      "rawHref": "https://www.ggac.fr/index.php?page=139",
+      "text": "Dictionnaire des familles d'Estourmel"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=34",
+      "rawHref": "https://www.ggac.fr/index.php?page=34",
+      "text": "Dictionnaire des familles d'Estrun (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=109",
+      "rawHref": "https://www.ggac.fr/index.php?page=109",
+      "text": "Dictionnaire des familles d'Eswars"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=63",
+      "rawHref": "https://www.ggac.fr/index.php?page=63",
+      "text": "Dictionnaire des familles de Flesquières (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=35",
+      "rawHref": "https://www.ggac.fr/index.php?page=35",
+      "text": "Dictionnaire des familles de Fontaine-au-Pire (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=69",
+      "rawHref": "https://www.ggac.fr/index.php?page=69",
+      "text": "Dictionnaire des familles de Fontaine-Notre-Dame"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=132",
+      "rawHref": "https://www.ggac.fr/index.php?page=132",
+      "text": "Dictionnaire des familles de Gonnelieu"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=36",
+      "rawHref": "https://www.ggac.fr/index.php?page=36",
+      "text": "Dictionnaire des familles de Gouy-Saint-André"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=130",
+      "rawHref": "https://www.ggac.fr/index.php?page=130",
+      "text": "Dictionnaire des familles de Graincourt-lès-Havrincourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=117",
+      "rawHref": "https://www.ggac.fr/index.php?page=117",
+      "text": "Dictionnaire des familles d'Hendecourt-lès-Cagnicourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=96",
+      "rawHref": "https://www.ggac.fr/index.php?page=96",
+      "text": "Dictionnaire des familles d'Hermies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=65",
+      "rawHref": "https://www.ggac.fr/index.php?page=65",
+      "text": "Dictionnaire des familles d'Honnechy (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=138",
+      "rawHref": "https://www.ggac.fr/index.php?page=138",
+      "text": "Dictionnaire des familles d'Honnecourt-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=29",
+      "rawHref": "https://www.ggac.fr/index.php?page=29",
+      "text": "Dictionnaire des familles d'Inchy (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=71",
+      "rawHref": "https://www.ggac.fr/index.php?page=71",
+      "text": "Dictionnaire des familles d'Inchy-en-Artois (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=102",
+      "rawHref": "https://www.ggac.fr/index.php?page=102",
+      "text": "Dictionnaire des familles d'Iwuy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=67",
+      "rawHref": "https://www.ggac.fr/index.php?page=67",
+      "text": "Dictionnaire des familles de Lebucquière (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=141",
+      "rawHref": "https://www.ggac.fr/index.php?page=141",
+      "text": "Dictionnaire des familles de Maretz"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=94",
+      "rawHref": "https://www.ggac.fr/index.php?page=94",
+      "text": "Dictionnaire des familles de Marquion"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=93",
+      "rawHref": "https://www.ggac.fr/index.php?page=93",
+      "text": "Dictionnaire des familles de Masnières"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=87",
+      "rawHref": "https://www.ggac.fr/index.php?page=87",
+      "text": "Dictionnaire des familles de Maurois"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=66",
+      "rawHref": "https://www.ggac.fr/index.php?page=66",
+      "text": "Dictionnaire des familles de Mœuvres"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=128",
+      "rawHref": "https://www.ggac.fr/index.php?page=128",
+      "text": "Dictionnaire des familles de Naves"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=60",
+      "rawHref": "https://www.ggac.fr/index.php?page=60",
+      "text": "Dictionnaire des familles de Niergnies"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=73",
+      "rawHref": "https://www.ggac.fr/index.php?page=73",
+      "text": "Dictionnaire des familles de Noyelles-sur-Escaut"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=121",
+      "rawHref": "https://www.ggac.fr/index.php?page=121",
+      "text": "Dictionnaire des familles d'Ors"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=101",
+      "rawHref": "https://www.ggac.fr/index.php?page=101",
+      "text": "Dictionnaire des familles de Pronville-en-Artois"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=37",
+      "rawHref": "https://www.ggac.fr/index.php?page=37",
+      "text": "Dictionnaire des familles de Proville (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=78",
+      "rawHref": "https://www.ggac.fr/index.php?page=78",
+      "text": "Dictionnaire des familles de Quéant"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=80",
+      "rawHref": "https://www.ggac.fr/index.php?page=80",
+      "text": "Dictionnaire des familles de Raillencourt-Sainte-Olle"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=61",
+      "rawHref": "https://www.ggac.fr/index.php?page=61",
+      "text": "Dictionnaire des familles de Ramillies (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=140",
+      "rawHref": "https://www.ggac.fr/index.php?page=140",
+      "text": "Dictionnaire des familles de Reumont"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=127",
+      "rawHref": "https://www.ggac.fr/index.php?page=127",
+      "text": "Dictionnaire des familles de Ribécourt-la-Tour"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=118",
+      "rawHref": "https://www.ggac.fr/index.php?page=118",
+      "text": "Dictionnaire des familles de Rieux-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=89",
+      "rawHref": "https://www.ggac.fr/index.php?page=89",
+      "text": "Dictionnaire des familles de Rumilly-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=81",
+      "rawHref": "https://www.ggac.fr/index.php?page=81",
+      "text": "Dictionnaire des familles de Sailly-lez-Cambrai"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=38",
+      "rawHref": "https://www.ggac.fr/index.php?page=38",
+      "text": "Dictionnaire des familles de Sains-lès-Marquion (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=133",
+      "rawHref": "https://www.ggac.fr/index.php?page=133",
+      "text": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=134",
+      "rawHref": "https://www.ggac.fr/index.php?page=134",
+      "text": "Dictionnaire des familles de Saint-Vaast-en-Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=82",
+      "rawHref": "https://www.ggac.fr/index.php?page=82",
+      "text": "Dictionnaire des familles de Sancourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=107",
+      "rawHref": "https://www.ggac.fr/index.php?page=107",
+      "text": "Dictionnaire des familles de Sauchy-Cauchy"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=108",
+      "rawHref": "https://www.ggac.fr/index.php?page=108",
+      "text": "Dictionnaire des familles de Sauchy-Lestrée"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=91",
+      "rawHref": "https://www.ggac.fr/index.php?page=91",
+      "text": "Dictionnaire des familles de Séranvillers-Forenville"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=70",
+      "rawHref": "https://www.ggac.fr/index.php?page=70",
+      "text": "Dictionnaire des familles de Thun-l'Évêque"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=39",
+      "rawHref": "https://www.ggac.fr/index.php?page=39",
+      "text": "Dictionnaire des familles de Thun-Saint-Martin (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=72",
+      "rawHref": "https://www.ggac.fr/index.php?page=72",
+      "text": "Dictionnaire des familles de Trescault (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=115",
+      "rawHref": "https://www.ggac.fr/index.php?page=115",
+      "text": "Dictionnaire des familles de Troisvilles"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=68",
+      "rawHref": "https://www.ggac.fr/index.php?page=68",
+      "text": "Dictionnaire des familles de Vélu (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=104",
+      "rawHref": "https://www.ggac.fr/index.php?page=104",
+      "text": "Dictionnaire des familles de Viesly"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=40",
+      "rawHref": "https://www.ggac.fr/index.php?page=40",
+      "text": "Dictionnaire des familles de Villers-en-Cauchies (2e édition)"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=126",
+      "rawHref": "https://www.ggac.fr/index.php?page=126",
+      "text": "Dictionnaire des familles de Villers-Guislain"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=111",
+      "rawHref": "https://www.ggac.fr/index.php?page=111",
+      "text": "Dictionnaire des familles de Villers-lès-Cagnicourt"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=125",
+      "rawHref": "https://www.ggac.fr/index.php?page=125",
+      "text": "Dictionnaire des familles de Villers-Plouich"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=77",
+      "rawHref": "https://www.ggac.fr/index.php?page=77",
+      "text": "Dictionnaire des familles de Wambaix"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=41",
+      "rawHref": "https://www.ggac.fr/index.php?page=41",
+      "text": "Bulletins et revues généalogiques"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=42",
+      "rawHref": "https://www.ggac.fr/index.php?page=42",
+      "text": "Contrats de mariage et autres..."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=55",
+      "rawHref": "https://www.ggac.fr/index.php?page=55",
+      "text": "Catalogue de la bibliothèque du G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=85",
+      "rawHref": "https://www.ggac.fr/index.php?page=85",
+      "text": "Archives en ligne"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=47",
+      "rawHref": "https://www.ggac.fr/index.php?page=47",
+      "text": "Armorial des communes étudiées par le G.G.A.C."
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=59",
+      "rawHref": "https://www.ggac.fr/index.php?page=59",
+      "text": "Les pairs et pairies du Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=48",
+      "rawHref": "https://www.ggac.fr/index.php?page=48",
+      "text": "Les paroisses de Cambrai avant et pendant la Révolution"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=58",
+      "rawHref": "https://www.ggac.fr/index.php?page=58",
+      "text": "La carte de CASSINI pour le Cambrésis"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=49",
+      "rawHref": "https://www.ggac.fr/index.php?page=49",
+      "text": "Revue des revues"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=51",
+      "rawHref": "https://www.ggac.fr/index.php?page=51",
+      "text": "Liens utiles"
+    },
+    {
+      "href": "https://www.ggac.fr/contacts.php",
+      "rawHref": "https://www.ggac.fr/contacts.php",
+      "text": "Nous écrire"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=56",
+      "rawHref": "https://www.ggac.fr/index.php?page=56",
+      "text": "Coordonnées de l'association"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=2",
+      "rawHref": "https://www.ggac.fr/index.php?page=2",
+      "text": "Mentions légales"
+    },
+    {
+      "href": "https://www.ggac.fr/plan_site.php#haut",
+      "rawHref": "#haut",
+      "text": "Retour en haut de la page"
+    },
+    {
+      "href": "https://www.ggac.fr/contacts.php",
+      "rawHref": "https://www.ggac.fr/contacts.php",
+      "text": "Nous écrire"
+    },
+    {
+      "href": "https://www.ggac.fr/index.php?page=2",
+      "rawHref": "https://www.ggac.fr/index.php?page=2",
+      "text": "Mentions légales"
+    },
+    {
+      "href": "https://www.ggac.fr/plan_site.php",
+      "rawHref": "plan_site.php",
+      "text": "Plan du site"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ggac.fr/images/gris.gif",
+      "alt": "",
+      "width": 1,
+      "height": 1,
+      "displayed": "1x1"
+    },
+    {
+      "src": "https://www.ggac.fr/images/banniere.jpg",
+      "alt": "Retour à la page d'accueil",
+      "width": 976,
+      "height": 125,
+      "displayed": "976x125"
+    },
+    {
+      "src": "https://www.ggac.fr/images/gris.gif",
+      "alt": "",
+      "width": 1,
+      "height": 1,
+      "displayed": "1x1"
+    },
+    {
+      "src": "https://www.ggac.fr/images/rss.gif",
+      "alt": "Flux RSS",
+      "width": 12,
+      "height": 12,
+      "displayed": "12x12",
+      "inLink": "https://www.ggac.fr/rss.xml"
+    },
+    {
+      "src": "https://www.ggac.fr/images/actualites.png",
+      "alt": "Actualités",
+      "width": 150,
+      "height": 28,
+      "displayed": "150x28"
+    },
+    {
+      "src": "https://www.ggac.fr/images/pointilles.jpg",
+      "alt": "",
+      "width": 137,
+      "height": 10,
+      "displayed": "137x10"
+    },
+    {
+      "src": "https://www.ggac.fr/images/gris.gif",
+      "alt": "",
+      "width": 1,
+      "height": 1,
+      "displayed": "1x1"
+    },
+    {
+      "src": "https://www.ggac.fr/images/arbre.gif",
+      "alt": "Retour en haut de la page",
+      "width": 38,
+      "height": 40,
+      "displayed": "38x40",
+      "inLink": "https://www.ggac.fr/plan_site.php#haut"
+    }
+  ],
+  "bgImages": [
+    "https://www.ggac.fr/images/down.gif",
+    "https://www.ggac.fr/images/menu.gif",
+    "https://www.ggac.fr/images/fly.gif",
+    "https://www.ggac.fr/images/degrade.jpg",
+    "https://www.ggac.fr/images/lien_rouge.gif",
+    "https://www.ggac.fr/images/loupe.gif",
+    "https://www.ggac.fr/images/bouton.jpg",
+    "https://www.ggac.fr/images/feuillage_bas.jpg",
+    "https://www.ggac.fr/images/feuillage_haut.jpg",
+    "https://www.ggac.fr/images/lien_gris.gif"
+  ],
+  "iframes": [
+    {
+      "tag": "object",
+      "src": "https://www.ggac.fr/plan_site.php",
+      "width": "1",
+      "height": "1"
+    },
+    {
+      "tag": "embed",
+      "src": "https://www.ggac.fr/stat.swf?uri=",
+      "width": "1",
+      "height": "1"
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.ggac.fr/rechercher.php",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "requete",
+          "id": "requete",
+          "value": "Rechercher sur le site",
+          "label": "Mis à jour le 28/11/26 - 120 344 visiteurs depuis le 12/03/10 Agenda - Adhésion - Tarifs - Commande - Flux RSS"
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "name": "ok",
+          "id": "ok",
+          "value": " OK ",
+          "label": "Mis à jour le 28/11/26 - 120 344 visiteurs depuis le 12/03/10 Agenda - Adhésion - Tarifs - Commande - Flux RSS"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "Accueil L'association Agenda Présentation Assemblée générale 2025 Scaldobrésia 2025 Retraite et bénévolat Zone d'action Adhésion Conseil d'administration Membres fondateurs Membres donateurs Publications Nouvelles publications Farda Farda n° 1 à 10 Farda n° 11 à 20 Farda n° 21 à 30 Farda n° 31 à 40 Farda n° 41 à 50 Farda n° 51 à 60 Farda n° 61 à 70 Farda n° 71 à 80 Farda n° 81 à 90 Farda n° 91 à 100 Farda n° 101 à 110 Questions des membres Questions des Farda n° 1 à 10 Questions des Farda n° 11 à 20 Questions des Farda n° 21 à 30 Questions des Farda n° 31 à 40 Questions des Farda n° 41 à 50 Questions des Farda n° 51 à 60 Questions des Farda n° 61 à 70 Questions des Farda n° 71 à 80 Questions des Farda n° 81 à 90 Questions des Farda n° 91 à 100 Questions des Farda n° 101 à 110 Éditions du G.G.A.C. Généalogies du Cambrésis Fardes cambrésiennes Dictionnaires des familles Anneux Awoingt Banteux Bantouzelle Baralle Beaumont-en-Cis Beauvois-en-Cis Bertry Béthencourt Bévillers Blécourt Bourlon Boursies Boussières-en-Cambrésis Briastre Buissy Cagnoncles Cantaing-sur-Escaut Cattenières Caudry Cauroir Dehéries Doignies Épinoy Escaudœuvres Esnes Estourmel Estrun Eswars Flesquières Fontaine-au-Pire Fontaine-Notre-Dame Gonnelieu Gouy-Saint-André Graincourt-lès-Havrincourt Hendecourt-lès-Cagnicourt Hermies Honnechy Honnecourt-sur-Escaut Inchy Inchy-en-Artois Iwuy Lebucquière Maretz Marquion Masnières Maurois Mœuvres Naves Niergnies Noyelles-sur-Escaut Ors Pronville-en-Artois Proville Quéant Raillencourt-Sainte-Olle Ramillies Reumont Ribécourt-la-Tour Rieux-en-Cambrésis Rumilly-en-Cis Sailly-lez-Cambrai Sains-lès-Marquion Saint-Hilaire-lez-Cambrai Saint-Vaast-en-Cambrésis Sancourt Sauchy-Cauchy Sauchy-Lestrée Séranvillers-Forenville Thun-l'Évêque Thun-Saint-Martin Trescault Troisvilles Vélu Viesly Villers-en-Cauchies Villers-Guislain Villers-lès-Cagnicourt Villers-Plouich Wambaix Bibliothèque Bulletins et revues Contrats de mariage et autres... Catalogue Divers Archives en ligne Armorial Pairies du Cambrésis Paroisses de Cambrai Carte de CASSINI Revue des revues Liens utiles Contacts Nous écrire Coordonnées Espace membre"
+      ],
+      [
+        "Mis à jour le 28/11/26 - 120 344 visiteurs depuis le 12/03/10",
+        "Agenda - Adhésion - Tarifs - Commande - Flux RSS"
+      ],
+      [
+        "PROCHAINE PERMANENCE Samedi 28 novembre 2026 de 14h00 à 17h00 au siège de l'association. Plan du site L'association Agenda Présentation du G.G.A.C. Rapport moral de l'assemblée générale 2025 6e congrès européen de Généalogie et d'Histoire locale \"Scaldobrésia 2025\" Reconnaissance du bénévolat au G.G.A.C. Zone d'action Adhérer au G.G.A.C. Conseil d'administration Membres fondateurs Membres donateurs Publications Nouvelles publications Farda, bulletin interne d'informations Sommaire des numéros 1 à 10 de Farda Sommaire des numéros 11 à 20 de Farda Sommaire des numéros 21 à 30 de Farda Sommaire des numéros 31 à 40 de Farda Sommaire des numéros 41 à 50 de Farda Sommaire des numéros 51 à 60 de Farda Sommaire des numéros 61 à 70 de Farda Sommaire des numéros 71 à 80 de Farda Sommaire des numéros 81 à 90 de Farda Sommaire des numéros 91 à 100 de Farda Sommaire des numéros 101 à 110 de Farda Questions parues dans Farda Questions parues dans les numéros 1 à 10 de Farda Questions parues dans les numéros 11 à 20 de Farda Questions parues dans les numéros 21 à 30 de Farda Questions parues dans les numéros 31 à 40 de Farda Questions parues dans les numéros 41 à 50 de Farda Questions parues dans les numéros 51 à 60 de Farda Questions parues dans les numéros 61 à 70 de Farda Questions parues dans les numéros 71 à 80 de Farda Questions parues dans les numéros 81 à 90 de Farda Questions parues dans les numéros 91 à 100 de Farda Questions parues dans les numéros 101 à 110 de Farda Les éditions du G.G.A.C. Les généalogies du Cambrésis Les fardes cambrésiennes Les dictionnaires des familles Dictionnaire des familles d'Anneux Dictionnaire des familles d'Awoingt (2e édition) Dictionnaire des familles de Banteux Dictionnaire des familles de Bantouzelle Dictionnaire des familles de Baralle Dictionnaire des familles de Beaumont-en-Cambrésis (2e édition) Dictionnaire des familles de Beauvois-en-Cambrésis (2e édition) Dictionnaire des familles de Bertry (2e édition) Dictionnaire des familles de Béthencourt Dictionnaire des familles de Bévillers Dictionnaire des familles de Blécourt Dictionnaire des familles de Bourlon (2e édition) Dictionnaire des familles de Boursies Dictionnaire des familles de Boussières-en-Cambrésis Dictionnaire des familles de Briastre Dictionnaire des familles de Buissy Dictionnaire des familles de Cagnoncles Dictionnaire des familles de Cantaing-sur-Escaut Dictionnaire des familles de Cattenières (2e édition) Dictionnaire des familles de Caudry Dictionnaire des familles de Cauroir Dictionnaire des familles de Dehéries Dictionnaire des familles de Doignies Dictionnaire des familles d'Épinoy Dictionnaire des familles d'Escaudœuvres (3e édition) Dictionnaire des familles d'Esnes Dictionnaire des familles d'Estourmel Dictionnaire des familles d'Estrun (2e édition) Dictionnaire des familles d'Eswars Dictionnaire des familles de Flesquières (2e édition) Dictionnaire des familles de Fontaine-au-Pire (2e édition) Dictionnaire des familles de Fontaine-Notre-Dame Dictionnaire des familles de Gonnelieu Dictionnaire des familles de Gouy-Saint-André Dictionnaire des familles de Graincourt-lès-Havrincourt Dictionnaire des familles d'Hendecourt-lès-Cagnicourt Dictionnaire des familles d'Hermies Dictionnaire des familles d'Honnechy (2e édition) Dictionnaire des familles d'Honnecourt-sur-Escaut Dictionnaire des familles d'Inchy (2e édition) Dictionnaire des familles d'Inchy-en-Artois (2e édition) Dictionnaire des familles d'Iwuy Dictionnaire des familles de Lebucquière (2e édition) Dictionnaire des familles de Maretz Dictionnaire des familles de Marquion Dictionnaire des familles de Masnières Dictionnaire des familles de Maurois Dictionnaire des familles de Mœuvres Dictionnaire des familles de Naves Dictionnaire des familles de Niergnies Dictionnaire des familles de Noyelles-sur-Escaut Dictionnaire des familles d'Ors Dictionnaire des familles de Pronville-en-Artois Dictionnaire des familles de Proville (2e édition) Dictionnaire des familles de Quéant Dictionnaire des familles de Raillencourt-Sainte-Olle Dictionnaire des familles de Ramillies (2e édition) Dictionnaire des familles de Reumont Dictionnaire des familles de Ribécourt-la-Tour Dictionnaire des familles de Rieux-en-Cambrésis Dictionnaire des familles de Rumilly-en-Cambrésis Dictionnaire des familles de Sailly-lez-Cambrai Dictionnaire des familles de Sains-lès-Marquion (2e édition) Dictionnaire des familles de Saint-Hilaire-lez-Cambrai Dictionnaire des familles de Saint-Vaast-en-Cambrésis Dictionnaire des familles de Sancourt Dictionnaire des familles de Sauchy-Cauchy Dictionnaire des familles de Sauchy-Lestrée Dictionnaire des familles de Séranvillers-Forenville Dictionnaire des familles de Thun-l'Évêque Dictionnaire des familles de Thun-Saint-Martin (2e édition) Dictionnaire des familles de Trescault (2e édition) Dictionnaire des familles de Troisvilles Dictionnaire des familles de Vélu (2e édition) Dictionnaire des familles de Viesly Dictionnaire des familles de Villers-en-Cauchies (2e édition) Dictionnaire des familles de Villers-Guislain Dictionnaire des familles de Villers-lès-Cagnicourt Dictionnaire des familles de Villers-Plouich Dictionnaire des familles de Wambaix Bibliothèque Bulletins et revues généalogiques Contrats de mariage et autres... Catalogue de la bibliothèque du G.G.A.C. Divers Archives en ligne Armorial des communes étudiées par le G.G.A.C. Les pairs et pairies du Cambrésis Les paroisses de Cambrai avant et pendant la Révolution La carte de CASSINI pour le Cambrésis Revue des revues Liens utiles Contacts Nous écrire Coordonnées de l'association Hors-rubrique Mentions légales"
+      ],
+      [
+        "Nous écrire - Mentions légales - Plan du site"
+      ],
+      [
+        "Raphaël WIART © 2010-2026"
+      ]
+    ],
+    [
+      [
+        "PROCHAINE PERMANENCE Samedi 28 novembre 2026 de 14h00 à 17h00 au siège de l'association.",
+        "",
+        "Plan du site L'association Agenda Présentation du G.G.A.C. Rapport moral de l'assemblée générale 2025 6e congrès européen de Généalogie et d'Histoire locale \"Scaldobrésia 2025\" Reconnaissance du bénévolat au G.G.A.C. Zone d'action Adhérer au G.G.A.C. Conseil d'administration Membres fondateurs Membres donateurs Publications Nouvelles publications Farda, bulletin interne d'informations Sommaire des numéros 1 à 10 de Farda Sommaire des numéros 11 à 20 de Farda Sommaire des numéros 21 à 30 de Farda Sommaire des numéros 31 à 40 de Farda Sommaire des numéros 41 à 50 de Farda Sommaire des numéros 51 à 60 de Farda Sommaire des numéros 61 à 70 de Farda Sommaire des numéros 71 à 80 de Farda Sommaire des numéros 81 à 90 de Farda Sommaire des numéros 91 à 100 de Farda Sommaire des numéros 101 à 110 de Farda Questions parues dans Farda Questions parues dans les numéros 1 à 10 de Farda Questions parues dans les numéros 11 à 20 de Farda Questions parues dans les numéros 21 à 30 de Farda Questions parues dans les numéros 31 à 40 de Farda Questions parues dans les numéros 41 à 50 de Farda Questions parues dans les numéros 51 à 60 de Farda Questions parues dans les numéros 61 à 70 de Farda Questions parues dans les numéros 71 à 80 de Farda Questions parues dans les numéros 81 à 90 de Farda Questions parues dans les numéros 91 à 100 de Farda Questions parues dans les numéros 101 à 110 de Farda Les éditions du G.G.A.C. Les généalogies du Cambrésis Les fardes cambrésiennes Les dictionnaires des familles Dictionnaire des familles d'Anneux Dictionnaire des familles d'Awoingt (2e édition) Dictionnaire des familles de Banteux Dictionnaire des familles de Bantouzelle Dictionnaire des familles de Baralle Dictionnaire des familles de Beaumont-en-Cambrésis (2e édition) Dictionnaire des familles de Beauvois-en-Cambrésis (2e édition) Dictionnaire des familles de Bertry (2e édition) Dictionnaire des familles de Béthencourt Dictionnaire des familles de Bévillers Dictionnaire des familles de Blécourt Dictionnaire des familles de Bourlon (2e édition) Dictionnaire des familles de Boursies Dictionnaire des familles de Boussières-en-Cambrésis Dictionnaire des familles de Briastre Dictionnaire des familles de Buissy Dictionnaire des familles de Cagnoncles Dictionnaire des familles de Cantaing-sur-Escaut Dictionnaire des familles de Cattenières (2e édition) Dictionnaire des familles de Caudry Dictionnaire des familles de Cauroir Dictionnaire des familles de Dehéries Dictionnaire des familles de Doignies Dictionnaire des familles d'Épinoy Dictionnaire des familles d'Escaudœuvres (3e édition) Dictionnaire des familles d'Esnes Dictionnaire des familles d'Estourmel Dictionnaire des familles d'Estrun (2e édition) Dictionnaire des familles d'Eswars Dictionnaire des familles de Flesquières (2e édition) Dictionnaire des familles de Fontaine-au-Pire (2e édition) Dictionnaire des familles de Fontaine-Notre-Dame Dictionnaire des familles de Gonnelieu Dictionnaire des familles de Gouy-Saint-André Dictionnaire des familles de Graincourt-lès-Havrincourt Dictionnaire des familles d'Hendecourt-lès-Cagnicourt Dictionnaire des familles d'Hermies Dictionnaire des familles d'Honnechy (2e édition) Dictionnaire des familles d'Honnecourt-sur-Escaut Dictionnaire des familles d'Inchy (2e édition) Dictionnaire des familles d'Inchy-en-Artois (2e édition) Dictionnaire des familles d'Iwuy Dictionnaire des familles de Lebucquière (2e édition) Dictionnaire des familles de Maretz Dictionnaire des familles de Marquion Dictionnaire des familles de Masnières Dictionnaire des familles de Maurois Dictionnaire des familles de Mœuvres Dictionnaire des familles de Naves Dictionnaire des familles de Niergnies Dictionnaire des familles de Noyelles-sur-Escaut Dictionnaire des familles d'Ors Dictionnaire des familles de Pronville-en-Artois Dictionnaire des familles de Proville (2e édition) Dictionnaire des familles de Quéant Dictionnaire des familles de Raillencourt-Sainte-Olle Dictionnaire des familles de Ramillies (2e édition) Dictionnaire des familles de Reumont Dictionnaire des familles de Ribécourt-la-Tour Dictionnaire des familles de Rieux-en-Cambrésis Dictionnaire des familles de Rumilly-en-Cambrésis Dictionnaire des familles de Sailly-lez-Cambrai Dictionnaire des familles de Sains-lès-Marquion (2e édition) Dictionnaire des familles de Saint-Hilaire-lez-Cambrai Dictionnaire des familles de Saint-Vaast-en-Cambrésis Dictionnaire des familles de Sancourt Dictionnaire des familles de Sauchy-Cauchy Dictionnaire des familles de Sauchy-Lestrée Dictionnaire des familles de Séranvillers-Forenville Dictionnaire des familles de Thun-l'Évêque Dictionnaire des familles de Thun-Saint-Martin (2e édition) Dictionnaire des familles de Trescault (2e édition) Dictionnaire des familles de Troisvilles Dictionnaire des familles de Vélu (2e édition) Dictionnaire des familles de Viesly Dictionnaire des familles de Villers-en-Cauchies (2e édition) Dictionnaire des familles de Villers-Guislain Dictionnaire des familles de Villers-lès-Cagnicourt Dictionnaire des familles de Villers-Plouich Dictionnaire des familles de Wambaix Bibliothèque Bulletins et revues généalogiques Contrats de mariage et autres... Catalogue de la bibliothèque du G.G.A.C. Divers Archives en ligne Armorial des communes étudiées par le G.G.A.C. Les pairs et pairies du Cambrésis Les paroisses de Cambrai avant et pendant la Révolution La carte de CASSINI pour le Cambrésis Revue des revues Liens utiles Contacts Nous écrire Coordonnées de l'association Hors-rubrique Mentions légales"
+      ]
+    ]
+  ],
+  "navs": [
+    {
+      "selector": "ul#nav",
+      "linkCount": 138,
+      "tree": [
+        {
+          "text": "Accueil",
+          "href": "https://www.ggac.fr/index.php"
+        },
+        {
+          "text": "L'association",
+          "href": "https://www.ggac.fr/null",
+          "children": [
+            {
+              "text": "Agenda",
+              "href": "https://www.ggac.fr/agenda.php"
+            },
+            {
+              "text": "Présentation",
+              "href": "https://www.ggac.fr/index.php?page=3"
+            },
+            {
+              "text": "Assemblée générale 2025",
+              "href": "https://www.ggac.fr/index.php?page=53"
+            },
+            {
+              "text": "Scaldobrésia 2025",
+              "href": "https://www.ggac.fr/index.php?page=142"
+            },
+            {
+              "text": "Retraite et bénévolat",
+              "href": "https://www.ggac.fr/index.php?page=106"
+            },
+            {
+              "text": "Zone d'action",
+              "href": "https://www.ggac.fr/index.php?page=4"
+            },
+            {
+              "text": "Adhésion",
+              "href": "https://www.ggac.fr/index.php?page=5"
+            },
+            {
+              "text": "Conseil d'administration",
+              "href": "https://www.ggac.fr/index.php?page=6"
+            },
+            {
+              "text": "Membres fondateurs",
+              "href": "https://www.ggac.fr/index.php?page=7"
+            },
+            {
+              "text": "Membres donateurs",
+              "href": "https://www.ggac.fr/index.php?page=8"
+            }
+          ]
+        },
+        {
+          "text": "Publications",
+          "href": "https://www.ggac.fr/null",
+          "children": [
+            {
+              "text": "Nouvelles publications",
+              "href": "https://www.ggac.fr/index.php?page=62"
+            },
+            {
+              "text": "Farda",
+              "href": "https://www.ggac.fr/index.php?page=9",
+              "children": [
+                {
+                  "text": "Farda n° 1 à 10",
+                  "href": "https://www.ggac.fr/index.php?page=10"
+                },
+                {
+                  "text": "Farda n° 11 à 20",
+                  "href": "https://www.ggac.fr/index.php?page=11"
+                },
+                {
+                  "text": "Farda n° 21 à 30",
+                  "href": "https://www.ggac.fr/index.php?page=12"
+                },
+                {
+                  "text": "Farda n° 31 à 40",
+                  "href": "https://www.ggac.fr/index.php?page=13"
+                },
+                {
+                  "text": "Farda n° 41 à 50",
+                  "href": "https://www.ggac.fr/index.php?page=14"
+                },
+                {
+                  "text": "Farda n° 51 à 60",
+                  "href": "https://www.ggac.fr/index.php?page=15"
+                },
+                {
+                  "text": "Farda n° 61 à 70",
+                  "href": "https://www.ggac.fr/index.php?page=74"
+                },
+                {
+                  "text": "Farda n° 71 à 80",
+                  "href": "https://www.ggac.fr/index.php?page=97"
+                },
+                {
+                  "text": "Farda n° 81 à 90",
+                  "href": "https://www.ggac.fr/index.php?page=112"
+                },
+                {
+                  "text": "Farda n° 91 à 100",
+                  "href": "https://www.ggac.fr/index.php?page=136"
+                },
+                {
+                  "text": "Farda n° 101 à 110",
+                  "href": "https://www.ggac.fr/index.php?page=144"
+                }
+              ]
+            },
+            {
+              "text": "Questions des membres",
+              "href": "https://www.ggac.fr/index.php?page=16",
+              "children": [
+                {
+                  "text": "Questions des Farda n° 1 à 10",
+                  "href": "https://www.ggac.fr/index.php?page=17"
+                },
+                {
+                  "text": "Questions des Farda n° 11 à 20",
+                  "href": "https://www.ggac.fr/index.php?page=18"
+                },
+                {
+                  "text": "Questions des Farda n° 21 à 30",
+                  "href": "https://www.ggac.fr/index.php?page=19"
+                },
+                {
+                  "text": "Questions des Farda n° 31 à 40",
+                  "href": "https://www.ggac.fr/index.php?page=20"
+                },
+                {
+                  "text": "Questions des Farda n° 41 à 50",
+                  "href": "https://www.ggac.fr/index.php?page=21"
+                },
+                {
+                  "text": "Questions des Farda n° 51 à 60",
+                  "href": "https://www.ggac.fr/index.php?page=22"
+                },
+                {
+                  "text": "Questions des Farda n° 61 à 70",
+                  "href": "https://www.ggac.fr/index.php?page=75"
+                },
+                {
+                  "text": "Questions des Farda n° 71 à 80",
+                  "href": "https://www.ggac.fr/index.php?page=98"
+                },
+                {
+                  "text": "Questions des Farda n° 81 à 90",
+                  "href": "https://www.ggac.fr/index.php?page=113"
+                },
+                {
+                  "text": "Questions des Farda n° 91 à 100",
+                  "href": "https://www.ggac.fr/index.php?page=137"
+                },
+                {
+                  "text": "Questions des Farda n° 101 à 110",
+                  "href": "https://www.ggac.fr/index.php?page=145"
+                }
+              ]
+            },
+            {
+              "text": "Éditions du G.G.A.C.",
+              "href": "https://www.ggac.fr/index.php?page=23"
+            },
+            {
+              "text": "Généalogies du Cambrésis",
+              "href": "https://www.ggac.fr/index.php?page=24"
+            },
+            {
+              "text": "Fardes cambrésiennes",
+              "href": "https://www.ggac.fr/index.php?page=25"
+            },
+            {
+              "text": "Dictionnaires des familles",
+              "href": "https://www.ggac.fr/index.php?page=26",
+              "children": [
+                {
+                  "text": "Anneux",
+                  "href": "https://www.ggac.fr/index.php?page=76"
+                },
+                {
+                  "text": "Awoingt",
+                  "href": "https://www.ggac.fr/index.php?page=30"
+                },
+                {
+                  "text": "Banteux",
+                  "href": "https://www.ggac.fr/index.php?page=122"
+                },
+                {
+                  "text": "Bantouzelle",
+                  "href": "https://www.ggac.fr/index.php?page=124"
+                },
+                {
+                  "text": "Baralle",
+                  "href": "https://www.ggac.fr/index.php?page=105"
+                },
+                {
+                  "text": "Beaumont-en-Cis",
+                  "href": "https://www.ggac.fr/index.php?page=27"
+                },
+                {
+                  "text": "Beauvois-en-Cis",
+                  "href": "https://www.ggac.fr/index.php?page=28"
+                },
+                {
+                  "text": "Bertry",
+                  "href": "https://www.ggac.fr/index.php?page=31"
+                },
+                {
+                  "text": "Béthencourt",
+                  "href": "https://www.ggac.fr/index.php?page=135"
+                },
+                {
+                  "text": "Bévillers",
+                  "href": "https://www.ggac.fr/index.php?page=103"
+                },
+                {
+                  "text": "Blécourt",
+                  "href": "https://www.ggac.fr/index.php?page=88"
+                },
+                {
+                  "text": "Bourlon",
+                  "href": "https://www.ggac.fr/index.php?page=32"
+                },
+                {
+                  "text": "Boursies",
+                  "href": "https://www.ggac.fr/index.php?page=92"
+                },
+                {
+                  "text": "Boussières-en-Cambrésis",
+                  "href": "https://www.ggac.fr/index.php?page=131"
+                },
+                {
+                  "text": "Briastre",
+                  "href": "https://www.ggac.fr/index.php?page=120"
+                },
+                {
+                  "text": "Buissy",
+                  "href": "https://www.ggac.fr/index.php?page=99"
+                },
+                {
+                  "text": "Cagnoncles",
+                  "href": "https://www.ggac.fr/index.php?page=84"
+                },
+                {
+                  "text": "Cantaing-sur-Escaut",
+                  "href": "https://www.ggac.fr/index.php?page=79"
+                },
+                {
+                  "text": "Cattenières",
+                  "href": "https://www.ggac.fr/index.php?page=33"
+                },
+                {
+                  "text": "Caudry",
+                  "href": "https://www.ggac.fr/index.php?page=116"
+                },
+                {
+                  "text": "Cauroir",
+                  "href": "https://www.ggac.fr/index.php?page=114"
+                },
+                {
+                  "text": "Dehéries",
+                  "href": "https://www.ggac.fr/index.php?page=123"
+                },
+                {
+                  "text": "Doignies",
+                  "href": "https://www.ggac.fr/index.php?page=86"
+                },
+                {
+                  "text": "Épinoy",
+                  "href": "https://www.ggac.fr/index.php?page=110"
+                },
+                {
+                  "text": "Escaudœuvres",
+                  "href": "https://www.ggac.fr/index.php?page=90"
+                },
+                {
+                  "text": "Esnes",
+                  "href": "https://www.ggac.fr/index.php?page=119"
+                },
+                {
+                  "text": "Estourmel",
+                  "href": "https://www.ggac.fr/index.php?page=139"
+                },
+                {
+                  "text": "Estrun",
+                  "href": "https://www.ggac.fr/index.php?page=34"
+                },
+                {
+                  "text": "Eswars",
+                  "href": "https://www.ggac.fr/index.php?page=109"
+                },
+                {
+                  "text": "Flesquières",
+                  "href": "https://www.ggac.fr/index.php?page=63"
+                },
+                {
+                  "text": "Fontaine-au-Pire",
+                  "href": "https://www.ggac.fr/index.php?page=35"
+                },
+                {
+                  "text": "Fontaine-Notre-Dame",
+                  "href": "https://www.ggac.fr/index.php?page=69"
+                },
+                {
+                  "text": "Gonnelieu",
+                  "href": "https://www.ggac.fr/index.php?page=132"
+                },
+                {
+                  "text": "Gouy-Saint-André",
+                  "href": "https://www.ggac.fr/index.php?page=36"
+                },
+                {
+                  "text": "Graincourt-lès-Havrincourt",
+                  "href": "https://www.ggac.fr/index.php?page=130"
+                },
+                {
+                  "text": "Hendecourt-lès-Cagnicourt",
+                  "href": "https://www.ggac.fr/index.php?page=117"
+                },
+                {
+                  "text": "Hermies",
+                  "href": "https://www.ggac.fr/index.php?page=96"
+                },
+                {
+                  "text": "Honnechy",
+                  "href": "https://www.ggac.fr/index.php?page=65"
+                },
+                {
+                  "text": "Honnecourt-sur-Escaut",
+                  "href": "https://www.ggac.fr/index.php?page=138"
+                },
+                {
+                  "text": "Inchy",
+                  "href": "https://www.ggac.fr/index.php?page=29"
+                },
+                {
+                  "text": "Inchy-en-Artois",
+                  "href": "https://www.ggac.fr/index.php?page=71"
+                },
+                {
+                  "text": "Iwuy",
+                  "href": "https://www.ggac.fr/index.php?page=102"
+                },
+                {
+                  "text": "Lebucquière",
+                  "href": "https://www.ggac.fr/index.php?page=67"
+                },
+                {
+                  "text": "Maretz",
+                  "href": "https://www.ggac.fr/index.php?page=141"
+                },
+                {
+                  "text": "Marquion",
+                  "href": "https://www.ggac.fr/index.php?page=94"
+                },
+                {
+                  "text": "Masnières",
+                  "href": "https://www.ggac.fr/index.php?page=93"
+                },
+                {
+                  "text": "Maurois",
+                  "href": "https://www.ggac.fr/index.php?page=87"
+                },
+                {
+                  "text": "Mœuvres",
+                  "href": "https://www.ggac.fr/index.php?page=66"
+                },
+                {
+                  "text": "Naves",
+                  "href": "https://www.ggac.fr/index.php?page=128"
+                },
+                {
+                  "text": "Niergnies",
+                  "href": "https://www.ggac.fr/index.php?page=60"
+                },
+                {
+                  "text": "Noyelles-sur-Escaut",
+                  "href": "https://www.ggac.fr/index.php?page=73"
+                },
+                {
+                  "text": "Ors",
+                  "href": "https://www.ggac.fr/index.php?page=121"
+                },
+                {
+                  "text": "Pronville-en-Artois",
+                  "href": "https://www.ggac.fr/index.php?page=101"
+                },
+                {
+                  "text": "Proville",
+                  "href": "https://www.ggac.fr/index.php?page=37"
+                },
+                {
+                  "text": "Quéant",
+                  "href": "https://www.ggac.fr/index.php?page=78"
+                },
+                {
+                  "text": "Raillencourt-Sainte-Olle",
+                  "href": "https://www.ggac.fr/index.php?page=80"
+                },
+                {
+                  "text": "Ramillies",
+                  "href": "https://www.ggac.fr/index.php?page=61"
+                },
+                {
+                  "text": "Reumont",
+                  "href": "https://www.ggac.fr/index.php?page=140"
+                },
+                {
+                  "text": "Ribécourt-la-Tour",
+                  "href": "https://www.ggac.fr/index.php?page=127"
+                },
+                {
+                  "text": "Rieux-en-Cambrésis",
+                  "href": "https://www.ggac.fr/index.php?page=118"
+                },
+                {
+                  "text": "Rumilly-en-Cis",
+                  "href": "https://www.ggac.fr/index.php?page=89"
+                },
+                {
+                  "text": "Sailly-lez-Cambrai",
+                  "href": "https://www.ggac.fr/index.php?page=81"
+                },
+                {
+                  "text": "Sains-lès-Marquion",
+                  "href": "https://www.ggac.fr/index.php?page=38"
+                },
+                {
+                  "text": "Saint-Hilaire-lez-Cambrai",
+                  "href": "https://www.ggac.fr/index.php?page=133"
+                },
+                {
+                  "text": "Saint-Vaast-en-Cambrésis",
+                  "href": "https://www.ggac.fr/index.php?page=134"
+                },
+                {
+                  "text": "Sancourt",
+                  "href": "https://www.ggac.fr/index.php?page=82"
+                },
+                {
+                  "text": "Sauchy-Cauchy",
+                  "href": "https://www.ggac.fr/index.php?page=107"
+                },
+                {
+                  "text": "Sauchy-Lestrée",
+                  "href": "https://www.ggac.fr/index.php?page=108"
+                },
+                {
+                  "text": "Séranvillers-Forenville",
+                  "href": "https://www.ggac.fr/index.php?page=91"
+                },
+                {
+                  "text": "Thun-l'Évêque",
+                  "href": "https://www.ggac.fr/index.php?page=70"
+                },
+                {
+                  "text": "Thun-Saint-Martin",
+                  "href": "https://www.ggac.fr/index.php?page=39"
+                },
+                {
+                  "text": "Trescault",
+                  "href": "https://www.ggac.fr/index.php?page=72"
+                },
+                {
+                  "text": "Troisvilles",
+                  "href": "https://www.ggac.fr/index.php?page=115"
+                },
+                {
+                  "text": "Vélu",
+                  "href": "https://www.ggac.fr/index.php?page=68"
+                },
+                {
+                  "text": "Viesly",
+                  "href": "https://www.ggac.fr/index.php?page=104"
+                },
+                {
+                  "text": "Villers-en-Cauchies",
+                  "href": "https://www.ggac.fr/index.php?page=40"
+                },
+                {
+                  "text": "Villers-Guislain",
+                  "href": "https://www.ggac.fr/index.php?page=126"
+                },
+                {
+                  "text": "Villers-lès-Cagnicourt",
+                  "href": "https://www.ggac.fr/index.php?page=111"
+                },
+                {
+                  "text": "Villers-Plouich",
+                  "href": "https://www.ggac.fr/index.php?page=125"
+                },
+                {
+                  "text": "Wambaix",
+                  "href": "https://www.ggac.fr/index.php?page=77"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Bibliothèque",
+          "href": "https://www.ggac.fr/null",
+          "children": [
+            {
+              "text": "Bulletins et revues",
+              "href": "https://www.ggac.fr/index.php?page=41"
+            },
+            {
+              "text": "Contrats de mariage et autres...",
+              "href": "https://www.ggac.fr/index.php?page=42"
+            },
+            {
+              "text": "Catalogue",
+              "href": "https://www.ggac.fr/index.php?page=55"
+            }
+          ]
+        },
+        {
+          "text": "Divers",
+          "href": "https://www.ggac.fr/null",
+          "children": [
+            {
+              "text": "Archives en ligne",
+              "href": "https://www.ggac.fr/index.php?page=85"
+            },
+            {
+              "text": "Armorial",
+              "href": "https://www.ggac.fr/index.php?page=47"
+            },
+            {
+              "text": "Pairies du Cambrésis",
+              "href": "https://www.ggac.fr/index.php?page=59"
+            },
+            {
+              "text": "Paroisses de Cambrai",
+              "href": "https://www.ggac.fr/index.php?page=48"
+            },
+            {
+              "text": "Carte de CASSINI",
+              "href": "https://www.ggac.fr/index.php?page=58"
+            },
+            {
+              "text": "Revue des revues",
+              "href": "https://www.ggac.fr/index.php?page=49"
+            },
+            {
+              "text": "Liens utiles",
+              "href": "https://www.ggac.fr/index.php?page=51"
+            }
+          ]
+        },
+        {
+          "text": "Contacts",
+          "href": "https://www.ggac.fr/null",
+          "children": [
+            {
+              "text": "Nous écrire",
+              "href": "https://www.ggac.fr/contacts.php"
+            },
+            {
+              "text": "Coordonnées",
+              "href": "https://www.ggac.fr/index.php?page=56"
+            }
+          ]
+        },
+        {
+          "text": "Espace membre",
+          "href": "https://www.ggac.fr/identification.php"
+        }
+      ]
+    },
+    {
+      "selector": "ul",
+      "linkCount": 10,
+      "tree": [
+        {
+          "text": "Agenda",
+          "href": "https://www.ggac.fr/agenda.php"
+        },
+        {
+          "text": "Présentation du G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=3"
+        },
+        {
+          "text": "Rapport moral de l'assemblée générale 2025",
+          "href": "https://www.ggac.fr/index.php?page=53"
+        },
+        {
+          "text": "6e congrès européen de Généalogie et d'Histoire locale \"Scaldobrésia 2025\"",
+          "href": "https://www.ggac.fr/index.php?page=142"
+        },
+        {
+          "text": "Reconnaissance du bénévolat au G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=106"
+        },
+        {
+          "text": "Zone d'action",
+          "href": "https://www.ggac.fr/index.php?page=4"
+        },
+        {
+          "text": "Adhérer au G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=5"
+        },
+        {
+          "text": "Conseil d'administration",
+          "href": "https://www.ggac.fr/index.php?page=6"
+        },
+        {
+          "text": "Membres fondateurs",
+          "href": "https://www.ggac.fr/index.php?page=7"
+        },
+        {
+          "text": "Membres donateurs",
+          "href": "https://www.ggac.fr/index.php?page=8"
+        }
+      ]
+    },
+    {
+      "selector": "ul",
+      "linkCount": 109,
+      "tree": [
+        {
+          "text": "Nouvelles publications",
+          "href": "https://www.ggac.fr/index.php?page=62"
+        },
+        {
+          "text": "Farda, bulletin interne d'informations",
+          "href": "https://www.ggac.fr/index.php?page=9"
+        },
+        {
+          "text": "Sommaire des numéros 1 à 10 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=10"
+        },
+        {
+          "text": "Sommaire des numéros 11 à 20 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=11"
+        },
+        {
+          "text": "Sommaire des numéros 21 à 30 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=12"
+        },
+        {
+          "text": "Sommaire des numéros 31 à 40 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=13"
+        },
+        {
+          "text": "Sommaire des numéros 41 à 50 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=14"
+        },
+        {
+          "text": "Sommaire des numéros 51 à 60 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=15"
+        },
+        {
+          "text": "Sommaire des numéros 61 à 70 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=74"
+        },
+        {
+          "text": "Sommaire des numéros 71 à 80 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=97"
+        },
+        {
+          "text": "Sommaire des numéros 81 à 90 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=112"
+        },
+        {
+          "text": "Sommaire des numéros 91 à 100 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=136"
+        },
+        {
+          "text": "Sommaire des numéros 101 à 110 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=144"
+        },
+        {
+          "text": "Questions parues dans Farda",
+          "href": "https://www.ggac.fr/index.php?page=16"
+        },
+        {
+          "text": "Questions parues dans les numéros 1 à 10 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=17"
+        },
+        {
+          "text": "Questions parues dans les numéros 11 à 20 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=18"
+        },
+        {
+          "text": "Questions parues dans les numéros 21 à 30 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=19"
+        },
+        {
+          "text": "Questions parues dans les numéros 31 à 40 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=20"
+        },
+        {
+          "text": "Questions parues dans les numéros 41 à 50 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=21"
+        },
+        {
+          "text": "Questions parues dans les numéros 51 à 60 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=22"
+        },
+        {
+          "text": "Questions parues dans les numéros 61 à 70 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=75"
+        },
+        {
+          "text": "Questions parues dans les numéros 71 à 80 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=98"
+        },
+        {
+          "text": "Questions parues dans les numéros 81 à 90 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=113"
+        },
+        {
+          "text": "Questions parues dans les numéros 91 à 100 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=137"
+        },
+        {
+          "text": "Questions parues dans les numéros 101 à 110 de Farda",
+          "href": "https://www.ggac.fr/index.php?page=145"
+        },
+        {
+          "text": "Les éditions du G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=23"
+        },
+        {
+          "text": "Les généalogies du Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=24"
+        },
+        {
+          "text": "Les fardes cambrésiennes",
+          "href": "https://www.ggac.fr/index.php?page=25"
+        },
+        {
+          "text": "Les dictionnaires des familles",
+          "href": "https://www.ggac.fr/index.php?page=26"
+        },
+        {
+          "text": "Dictionnaire des familles d'Anneux",
+          "href": "https://www.ggac.fr/index.php?page=76"
+        },
+        {
+          "text": "Dictionnaire des familles d'Awoingt (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=30"
+        },
+        {
+          "text": "Dictionnaire des familles de Banteux",
+          "href": "https://www.ggac.fr/index.php?page=122"
+        },
+        {
+          "text": "Dictionnaire des familles de Bantouzelle",
+          "href": "https://www.ggac.fr/index.php?page=124"
+        },
+        {
+          "text": "Dictionnaire des familles de Baralle",
+          "href": "https://www.ggac.fr/index.php?page=105"
+        },
+        {
+          "text": "Dictionnaire des familles de Beaumont-en-Cambrésis (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=27"
+        },
+        {
+          "text": "Dictionnaire des familles de Beauvois-en-Cambrésis (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=28"
+        },
+        {
+          "text": "Dictionnaire des familles de Bertry (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=31"
+        },
+        {
+          "text": "Dictionnaire des familles de Béthencourt",
+          "href": "https://www.ggac.fr/index.php?page=135"
+        },
+        {
+          "text": "Dictionnaire des familles de Bévillers",
+          "href": "https://www.ggac.fr/index.php?page=103"
+        },
+        {
+          "text": "Dictionnaire des familles de Blécourt",
+          "href": "https://www.ggac.fr/index.php?page=88"
+        },
+        {
+          "text": "Dictionnaire des familles de Bourlon (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=32"
+        },
+        {
+          "text": "Dictionnaire des familles de Boursies",
+          "href": "https://www.ggac.fr/index.php?page=92"
+        },
+        {
+          "text": "Dictionnaire des familles de Boussières-en-Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=131"
+        },
+        {
+          "text": "Dictionnaire des familles de Briastre",
+          "href": "https://www.ggac.fr/index.php?page=120"
+        },
+        {
+          "text": "Dictionnaire des familles de Buissy",
+          "href": "https://www.ggac.fr/index.php?page=99"
+        },
+        {
+          "text": "Dictionnaire des familles de Cagnoncles",
+          "href": "https://www.ggac.fr/index.php?page=84"
+        },
+        {
+          "text": "Dictionnaire des familles de Cantaing-sur-Escaut",
+          "href": "https://www.ggac.fr/index.php?page=79"
+        },
+        {
+          "text": "Dictionnaire des familles de Cattenières (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=33"
+        },
+        {
+          "text": "Dictionnaire des familles de Caudry",
+          "href": "https://www.ggac.fr/index.php?page=116"
+        },
+        {
+          "text": "Dictionnaire des familles de Cauroir",
+          "href": "https://www.ggac.fr/index.php?page=114"
+        },
+        {
+          "text": "Dictionnaire des familles de Dehéries",
+          "href": "https://www.ggac.fr/index.php?page=123"
+        },
+        {
+          "text": "Dictionnaire des familles de Doignies",
+          "href": "https://www.ggac.fr/index.php?page=86"
+        },
+        {
+          "text": "Dictionnaire des familles d'Épinoy",
+          "href": "https://www.ggac.fr/index.php?page=110"
+        },
+        {
+          "text": "Dictionnaire des familles d'Escaudœuvres (3e édition)",
+          "href": "https://www.ggac.fr/index.php?page=90"
+        },
+        {
+          "text": "Dictionnaire des familles d'Esnes",
+          "href": "https://www.ggac.fr/index.php?page=119"
+        },
+        {
+          "text": "Dictionnaire des familles d'Estourmel",
+          "href": "https://www.ggac.fr/index.php?page=139"
+        },
+        {
+          "text": "Dictionnaire des familles d'Estrun (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=34"
+        },
+        {
+          "text": "Dictionnaire des familles d'Eswars",
+          "href": "https://www.ggac.fr/index.php?page=109"
+        },
+        {
+          "text": "Dictionnaire des familles de Flesquières (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=63"
+        },
+        {
+          "text": "Dictionnaire des familles de Fontaine-au-Pire (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=35"
+        },
+        {
+          "text": "Dictionnaire des familles de Fontaine-Notre-Dame",
+          "href": "https://www.ggac.fr/index.php?page=69"
+        },
+        {
+          "text": "Dictionnaire des familles de Gonnelieu",
+          "href": "https://www.ggac.fr/index.php?page=132"
+        },
+        {
+          "text": "Dictionnaire des familles de Gouy-Saint-André",
+          "href": "https://www.ggac.fr/index.php?page=36"
+        },
+        {
+          "text": "Dictionnaire des familles de Graincourt-lès-Havrincourt",
+          "href": "https://www.ggac.fr/index.php?page=130"
+        },
+        {
+          "text": "Dictionnaire des familles d'Hendecourt-lès-Cagnicourt",
+          "href": "https://www.ggac.fr/index.php?page=117"
+        },
+        {
+          "text": "Dictionnaire des familles d'Hermies",
+          "href": "https://www.ggac.fr/index.php?page=96"
+        },
+        {
+          "text": "Dictionnaire des familles d'Honnechy (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=65"
+        },
+        {
+          "text": "Dictionnaire des familles d'Honnecourt-sur-Escaut",
+          "href": "https://www.ggac.fr/index.php?page=138"
+        },
+        {
+          "text": "Dictionnaire des familles d'Inchy (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=29"
+        },
+        {
+          "text": "Dictionnaire des familles d'Inchy-en-Artois (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=71"
+        },
+        {
+          "text": "Dictionnaire des familles d'Iwuy",
+          "href": "https://www.ggac.fr/index.php?page=102"
+        },
+        {
+          "text": "Dictionnaire des familles de Lebucquière (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=67"
+        },
+        {
+          "text": "Dictionnaire des familles de Maretz",
+          "href": "https://www.ggac.fr/index.php?page=141"
+        },
+        {
+          "text": "Dictionnaire des familles de Marquion",
+          "href": "https://www.ggac.fr/index.php?page=94"
+        },
+        {
+          "text": "Dictionnaire des familles de Masnières",
+          "href": "https://www.ggac.fr/index.php?page=93"
+        },
+        {
+          "text": "Dictionnaire des familles de Maurois",
+          "href": "https://www.ggac.fr/index.php?page=87"
+        },
+        {
+          "text": "Dictionnaire des familles de Mœuvres",
+          "href": "https://www.ggac.fr/index.php?page=66"
+        },
+        {
+          "text": "Dictionnaire des familles de Naves",
+          "href": "https://www.ggac.fr/index.php?page=128"
+        },
+        {
+          "text": "Dictionnaire des familles de Niergnies",
+          "href": "https://www.ggac.fr/index.php?page=60"
+        },
+        {
+          "text": "Dictionnaire des familles de Noyelles-sur-Escaut",
+          "href": "https://www.ggac.fr/index.php?page=73"
+        },
+        {
+          "text": "Dictionnaire des familles d'Ors",
+          "href": "https://www.ggac.fr/index.php?page=121"
+        },
+        {
+          "text": "Dictionnaire des familles de Pronville-en-Artois",
+          "href": "https://www.ggac.fr/index.php?page=101"
+        },
+        {
+          "text": "Dictionnaire des familles de Proville (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=37"
+        },
+        {
+          "text": "Dictionnaire des familles de Quéant",
+          "href": "https://www.ggac.fr/index.php?page=78"
+        },
+        {
+          "text": "Dictionnaire des familles de Raillencourt-Sainte-Olle",
+          "href": "https://www.ggac.fr/index.php?page=80"
+        },
+        {
+          "text": "Dictionnaire des familles de Ramillies (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=61"
+        },
+        {
+          "text": "Dictionnaire des familles de Reumont",
+          "href": "https://www.ggac.fr/index.php?page=140"
+        },
+        {
+          "text": "Dictionnaire des familles de Ribécourt-la-Tour",
+          "href": "https://www.ggac.fr/index.php?page=127"
+        },
+        {
+          "text": "Dictionnaire des familles de Rieux-en-Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=118"
+        },
+        {
+          "text": "Dictionnaire des familles de Rumilly-en-Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=89"
+        },
+        {
+          "text": "Dictionnaire des familles de Sailly-lez-Cambrai",
+          "href": "https://www.ggac.fr/index.php?page=81"
+        },
+        {
+          "text": "Dictionnaire des familles de Sains-lès-Marquion (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=38"
+        },
+        {
+          "text": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai",
+          "href": "https://www.ggac.fr/index.php?page=133"
+        },
+        {
+          "text": "Dictionnaire des familles de Saint-Vaast-en-Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=134"
+        },
+        {
+          "text": "Dictionnaire des familles de Sancourt",
+          "href": "https://www.ggac.fr/index.php?page=82"
+        },
+        {
+          "text": "Dictionnaire des familles de Sauchy-Cauchy",
+          "href": "https://www.ggac.fr/index.php?page=107"
+        },
+        {
+          "text": "Dictionnaire des familles de Sauchy-Lestrée",
+          "href": "https://www.ggac.fr/index.php?page=108"
+        },
+        {
+          "text": "Dictionnaire des familles de Séranvillers-Forenville",
+          "href": "https://www.ggac.fr/index.php?page=91"
+        },
+        {
+          "text": "Dictionnaire des familles de Thun-l'Évêque",
+          "href": "https://www.ggac.fr/index.php?page=70"
+        },
+        {
+          "text": "Dictionnaire des familles de Thun-Saint-Martin (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=39"
+        },
+        {
+          "text": "Dictionnaire des familles de Trescault (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=72"
+        },
+        {
+          "text": "Dictionnaire des familles de Troisvilles",
+          "href": "https://www.ggac.fr/index.php?page=115"
+        },
+        {
+          "text": "Dictionnaire des familles de Vélu (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=68"
+        },
+        {
+          "text": "Dictionnaire des familles de Viesly",
+          "href": "https://www.ggac.fr/index.php?page=104"
+        },
+        {
+          "text": "Dictionnaire des familles de Villers-en-Cauchies (2e édition)",
+          "href": "https://www.ggac.fr/index.php?page=40"
+        },
+        {
+          "text": "Dictionnaire des familles de Villers-Guislain",
+          "href": "https://www.ggac.fr/index.php?page=126"
+        },
+        {
+          "text": "Dictionnaire des familles de Villers-lès-Cagnicourt",
+          "href": "https://www.ggac.fr/index.php?page=111"
+        },
+        {
+          "text": "Dictionnaire des familles de Villers-Plouich",
+          "href": "https://www.ggac.fr/index.php?page=125"
+        },
+        {
+          "text": "Dictionnaire des familles de Wambaix",
+          "href": "https://www.ggac.fr/index.php?page=77"
+        }
+      ]
+    },
+    {
+      "selector": "ul",
+      "linkCount": 3,
+      "tree": [
+        {
+          "text": "Bulletins et revues généalogiques",
+          "href": "https://www.ggac.fr/index.php?page=41"
+        },
+        {
+          "text": "Contrats de mariage et autres...",
+          "href": "https://www.ggac.fr/index.php?page=42"
+        },
+        {
+          "text": "Catalogue de la bibliothèque du G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=55"
+        }
+      ]
+    },
+    {
+      "selector": "ul",
+      "linkCount": 7,
+      "tree": [
+        {
+          "text": "Archives en ligne",
+          "href": "https://www.ggac.fr/index.php?page=85"
+        },
+        {
+          "text": "Armorial des communes étudiées par le G.G.A.C.",
+          "href": "https://www.ggac.fr/index.php?page=47"
+        },
+        {
+          "text": "Les pairs et pairies du Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=59"
+        },
+        {
+          "text": "Les paroisses de Cambrai avant et pendant la Révolution",
+          "href": "https://www.ggac.fr/index.php?page=48"
+        },
+        {
+          "text": "La carte de CASSINI pour le Cambrésis",
+          "href": "https://www.ggac.fr/index.php?page=58"
+        },
+        {
+          "text": "Revue des revues",
+          "href": "https://www.ggac.fr/index.php?page=49"
+        },
+        {
+          "text": "Liens utiles",
+          "href": "https://www.ggac.fr/index.php?page=51"
+        }
+      ]
+    }
+  ],
+  "stylesheets": [
+    "https://www.ggac.fr/javascript/styles.css",
+    "https://www.ggac.fr/javascript/print.css",
+    "https://www.ggac.fr/javascript/menu.css",
+    "https://www.ggac.fr/javascript/cookies.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-6NTCMFP0C6&cx=c&gtm=4e6bi0h2",
+    "https://www.googletagmanager.com/gtag/js?id=UA-133822658-4",
+    "https://www.ggac.fr/javascript/format.js",
+    "https://www.ggac.fr/javascript/active_flash.js",
+    "https://www.ggac.fr/javascript/identification.js",
+    "https://www.ggac.fr/javascript/autocomplete.js",
+    "https://www.ggac.fr/javascript/ajax.js",
+    "https://www.ggac.fr/javascript/cookies.js"
+  ],
+  "pageHeight": 2340,
+  "status": 200,
+  "slug": "plan-site-php",
+  "requestedUrl": "https://www.ggac.fr/plan_site.php"
+}
