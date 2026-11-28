@@ -1,0 +1,13 @@
+{
+  "name": "ggac-scrape",
+  "private": true,
+  "type": "module",
+  "description": "Extraction complète du site actuel ggac.fr (pages, contenus, images, styles, captures) avant refonte",
+  "scripts": {
+    "crawl": "node crawl.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.49.1",
+    "turndown": "7.2.0"
+  }
+}
