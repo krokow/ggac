@@ -1,40 +1,47 @@
 /* ==========================================================================
    G.G.A.C. — charte
-   Inspiration : registres paroissiaux, papier ancien, armes du Cambrésis
-   (d'or à trois lions d'azur), reliures bordeaux des dictionnaires.
+   Base claire et sobre, couleurs tirées des armes du Cambrésis
+   (d'or à trois lions d'azur), titres en grotesque.
    ========================================================================== */
 
 :root {
-  --paper: #f5efe3;
-  --paper-2: #ece3d0;
-  --paper-3: #e3d7bf;
-  --card: #fffcf6;
-  --ink: #1d2130;
-  --ink-2: #4b5060;
-  --ink-3: #6f7280;
-  --line: #d8cbb2;
-  --line-strong: #b9a985;
+  /* neutres */
+  --paper: #ffffff;
+  --paper-2: #f4f5f7;
+  --paper-3: #e9ebef;
+  --card: #ffffff;
+  --ink: #111827;
+  --ink-2: #4a5263;
+  --ink-3: #6b7280;
+  --line: #e3e6eb;
+  --line-strong: #c9ced6;
 
-  --azur: #1f3d7c;
-  --azur-ink: #152b5a;
-  --azur-wash: #e6ebf4;
-  --or: #e0b43a;
-  --or-wash: #f6ebc8;
-  --bordeaux: #7c1d2b;
-  --bordeaux-ink: #5f1520;
-  --bordeaux-wash: #f3e3e3;
-  --vert: #2d6a4c;
-  --vert-wash: #e2efe6;
-  --alerte: #9a4416;
-  --alerte-wash: #f8e7da;
+  /* armes du Cambrésis : d'or à trois lions d'azur */
+  --azur: #1c3f94;
+  --azur-ink: #0f2559;
+  --azur-wash: #eaf0fb;
+  --or: #f3c234;
+  --or-wash: #fdf5d8;
+  /* accent secondaire (alias conservé pour les boutons) */
+  --bordeaux: #1c3f94;
+  --bordeaux-ink: #0f2559;
+  --bordeaux-wash: #eaf0fb;
+  --rouge: #b42b2b;
+  --vert: #1f7a4d;
+  --vert-wash: #e5f4ec;
+  --alerte: #a14b0c;
+  --alerte-wash: #fdf0e3;
 
-  --serif: 'Spectral', Georgia, 'Times New Roman', serif;
+  --serif: 'Schibsted Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
   --sans: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
 
-  --wrap: 1180px;
+  --wrap: 1200px;
   --gutter: clamp(16px, 4vw, 32px);
-  --radius: 3px;
-  --shadow-book: 0 1px 1px rgb(40 30 10 / 0.12), 0 6px 14px -6px rgb(40 30 10 / 0.35);
+  --radius: 8px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgb(17 24 39 / 0.06), 0 1px 1px rgb(17 24 39 / 0.04);
+  --shadow-md: 0 10px 30px -12px rgb(17 24 39 / 0.18);
+  --shadow-book: 0 1px 2px rgb(17 24 39 / 0.12), 0 12px 24px -10px rgb(17 24 39 / 0.35);
 }
 
 *,
@@ -70,13 +77,14 @@ h2,
 h3,
 h4 {
   font-family: var(--serif);
-  font-weight: 600;
-  line-height: 1.2;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   color: var(--ink);
   margin: 0 0 0.5em;
   text-wrap: balance;
 }
-h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); letter-spacing: -0.03em; }
 h2 { font-size: clamp(1.45rem, 1.2rem + 1vw, 1.9rem); }
 h3 { font-size: 1.22rem; }
 h4 { font-size: 1.05rem; }
@@ -88,11 +96,12 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
-a:hover { color: var(--bordeaux); }
+a:hover { color: var(--azur-ink); }
 
 :focus-visible {
   outline: 3px solid var(--or);
   outline-offset: 2px;
+  border-radius: 4px;
 }
 
 ::selection { background: var(--or-wash); }

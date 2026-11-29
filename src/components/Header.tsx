@@ -75,14 +75,10 @@ export function Header() {
         <div className="wrap site-header__main">
           <Link href="/" className="brand" aria-label="G.G.A.C. — accueil">
             <img src={asset('/img/logo-blasons.png')} alt="" width={84} height={55} />
-            <span className="brand__name">
-              <b>G</b>roupe des <b>G</b>énéalogistes
-              <br />
-              <b>A</b>mateurs du <b>C</b>ambrésis
-            </span>
-            <span className="brand__short">
+            <span className="brand__text">
               <b>G.G.A.C.</b>
-              <small>Généalogistes amateurs du Cambrésis</small>
+              <small className="brand__full">Groupe des Généalogistes<br />Amateurs du Cambrésis</small>
+              <small className="brand__tag">Généalogie en Cambrésis</small>
             </span>
           </Link>
 

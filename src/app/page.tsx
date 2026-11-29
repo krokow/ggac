@@ -19,27 +19,21 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero__grid">
           <div className="hero__text">
-            <p className="label">Escaudœuvres · Cambrésis · Nord &amp; Pas-de-Calais</p>
+            <p className="hero__kicker">Association de généalogie · Escaudœuvres (59)</p>
             <h1>Retrouvez vos ancêtres du Cambrésis</h1>
             <p className="hero__lead">
-              Au local de la médiathèque d’Escaudœuvres, nos bénévoles dépouillent les registres, publient les dictionnaires des familles et
-              aident chacun à remonter le fil de son histoire, sur les {SITE.communes} communes du Cambrésis historique.
+              Registres dépouillés, dictionnaires des familles commune par commune, bases de données en ligne et entraide entre
+              passionnés, sur les {SITE.communes} communes du Cambrésis historique.
             </p>
             <div className="hero__actions">
-              <Link href="/adhesion" className="btn btn--lg">Adhérer au G.G.A.C.</Link>
-              <Link href="/publications" className="btn btn--lg btn--quiet">Parcourir les publications</Link>
+              <Link href="/adhesion" className="btn btn--lg btn--or">Adhérer au G.G.A.C.</Link>
+              <Link href="/publications" className="btn btn--lg btn--outline-light">Parcourir les publications</Link>
             </div>
-            <dl className="facts">
-              <div><dt>Communes étudiées</dt><dd>{SITE.communes}</dd></div>
-              <div><dt>Communes avec leur dictionnaire</dt><dd>{dicts.length}</dd></div>
-              <div><dt>Actes numérisés au local</dt><dd>3 M</dd></div>
-              <div><dt>Revue Farda depuis</dt><dd>1993</dd></div>
-            </dl>
           </div>
           <div className="hero__visual" aria-hidden>
-            <div className="fan">
-              {fan.map((b, i) => (
-                <div key={b.ref} className={`fan__book fan__book--${i}`}>
+            <div className="bookrow">
+              {fan.map((b) => (
+                <div key={b.ref} className="bookrow__item">
                   <Cover book={b} eager />
                 </div>
               ))}
@@ -47,37 +41,50 @@ export default function Home() {
             <NextPermanence />
           </div>
         </div>
+        <div className="wrap">
+          <dl className="facts">
+            <div><dt>communes étudiées</dt><dd>{SITE.communes}</dd></div>
+            <div><dt>communes avec leur dictionnaire</dt><dd>{dicts.length}</dd></div>
+            <div><dt>actes numérisés consultables au local</dt><dd>3 M</dd></div>
+            <div><dt>numéros de Farda depuis 1993</dt><dd>101</dd></div>
+          </dl>
+        </div>
       </section>
 
       <section className="section offer">
-        <div className="wrap offer__grid">
-          <article>
-            <p className="offer__num">I.</p>
-            <h2>Les permanences</h2>
-            <p>
-              Le mercredi et le 4<sup>e</sup> samedi du mois, de 14 h à 17 h : ordinateurs, généathèque de plus de {SITE.actes} d’actes,
-              accès privilège à Geneanet et Filae, logiciels Généatique et Heredis, et toutes nos publications en consultation.
-            </p>
-            <Link href="/agenda" className="link-arrow">Dates et accès</Link>
-          </article>
-          <article>
-            <p className="offer__num">II.</p>
-            <h2>Les publications</h2>
-            <p>
-              La revue <em>Farda</em> trois fois par an, les dictionnaires des familles commune par commune, des monographies et des
-              relevés. Imprimés à la demande, en version papier ou numérique.
-            </p>
-            <Link href="/publications" className="link-arrow">Le catalogue</Link>
-          </article>
-          <article>
-            <p className="offer__num">III.</p>
-            <h2>L’espace membre</h2>
-            <p>
-              Pour les adhérents : la bibliothèque numérique (tous les <em>Farda</em> depuis {SITE.fardaSince}), la base des décès depuis
-              1970 et, bientôt, les recensements et les registres paroissiaux de Cambrai.
-            </p>
-            <Link href="/espace-membre" className="link-arrow">Accéder à mon espace</Link>
-          </article>
+        <div className="wrap">
+          <div className="section-head">
+            <h2>Ce que vous trouverez chez nous</h2>
+          </div>
+          <div className="offer__grid">
+            <article className="offer__card">
+              <p className="offer__kicker">Au local</p>
+              <h3>Les permanences</h3>
+              <p>
+                Le mercredi et le 4<sup>e</sup> samedi du mois, de 14 h à 17 h : généathèque de plus de {SITE.actes} d’actes, Geneanet et
+                Filae en accès privilège, Généatique et Heredis, et toutes nos publications.
+              </p>
+              <Link href="/agenda" className="link-arrow">Dates et accès</Link>
+            </article>
+            <article className="offer__card">
+              <p className="offer__kicker">À lire</p>
+              <h3>Les publications</h3>
+              <p>
+                La revue <em>Farda</em> trois fois par an, les dictionnaires des familles, des monographies et des relevés. Imprimés à la
+                demande, en papier ou en numérique.
+              </p>
+              <Link href="/publications" className="link-arrow">Le catalogue</Link>
+            </article>
+            <article className="offer__card">
+              <p className="offer__kicker">En ligne</p>
+              <h3>L’espace membre</h3>
+              <p>
+                Tous les <em>Farda</em> depuis {SITE.fardaSince}, la base des décès depuis 1970 et bientôt les recensements et les
+                registres paroissiaux de Cambrai.
+              </p>
+              <Link href="/espace-membre" className="link-arrow">Accéder à mon espace</Link>
+            </article>
+          </div>
         </div>
       </section>
 

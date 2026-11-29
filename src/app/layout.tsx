@@ -1,9 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource/spectral/latin-400.css';
-import '@fontsource/spectral/latin-400-italic.css';
-import '@fontsource/spectral/latin-500.css';
-import '@fontsource/spectral/latin-600.css';
-import '@fontsource/spectral/latin-700.css';
+import '@fontsource-variable/schibsted-grotesk/wght.css';
 import '@fontsource/source-sans-3/latin-400.css';
 import '@fontsource/source-sans-3/latin-400-italic.css';
 import '@fontsource/source-sans-3/latin-600.css';
@@ -27,7 +23,7 @@ export const metadata: Metadata = {
   icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/img/favicon.png` },
 };
 
-export const viewport: Viewport = { themeColor: '#f5efe3', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#ffffff', width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -11,7 +11,7 @@ export function NextPermanence() {
   const list = ready ? upcoming(now, 3, 'permanence') : [];
   return (
     <div className="perm-card">
-      <p className="label" style={{ color: 'var(--bordeaux)' }}>Prochaines permanences</p>
+      <p className="label">Prochaines permanences au local</p>
       {list.length ? (
         <ul>
           {list.map((r) => {
