@@ -1,0 +1,154 @@
+import Link from 'next/link';
+import { BOOKS, BOOK_MAP, nouveautes, dictionnairesParCommune } from '@/content/catalogue';
+import { AGENDA } from '@/content/agenda';
+import { SITE } from '@/content/site';
+import { BookCard } from '@/components/BookCard';
+import { Cover } from '@/components/Cover';
+import { Icon } from '@/components/Icon';
+import { NextPermanence, UpcomingEvents } from '@/components/home/HomeAgenda';
+import { CommuneFinder } from '@/components/home/CommuneFinder';
+import { MemberTeaser } from '@/components/home/MemberTeaser';
+
+export default function Home() {
+  const fan = ['DF92', 'DF45', 'FA101', 'DF117'].map((r) => BOOK_MAP.get(r)!).filter(Boolean);
+  const dicts = dictionnairesParCommune();
+  const manifestations = AGENDA.filter((r) => r.kind === 'manifestation');
+
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap hero__grid">
+          <div className="hero__text">
+            <p className="label">Escaudœuvres · Cambrésis · Nord &amp; Pas-de-Calais</p>
+            <h1>Retrouvez vos ancêtres du Cambrésis</h1>
+            <p className="hero__lead">
+              Au local de la médiathèque d’Escaudœuvres, nos bénévoles dépouillent les registres, publient les dictionnaires des familles et
+              aident chacun à remonter le fil de son histoire, sur les {SITE.communes} communes du Cambrésis historique.
+            </p>
+            <div className="hero__actions">
+              <Link href="/adhesion" className="btn btn--lg">Adhérer au G.G.A.C.</Link>
+              <Link href="/publications" className="btn btn--lg btn--quiet">Parcourir les publications</Link>
+            </div>
+            <dl className="facts">
+              <div><dt>Communes étudiées</dt><dd>{SITE.communes}</dd></div>
+              <div><dt>Communes avec leur dictionnaire</dt><dd>{dicts.length}</dd></div>
+              <div><dt>Actes numérisés au local</dt><dd>3 M</dd></div>
+              <div><dt>Revue Farda depuis</dt><dd>1993</dd></div>
+            </dl>
+          </div>
+          <div className="hero__visual" aria-hidden>
+            <div className="fan">
+              {fan.map((b, i) => (
+                <div key={b.ref} className={`fan__book fan__book--${i}`}>
+                  <Cover book={b} eager />
+                </div>
+              ))}
+            </div>
+            <NextPermanence />
+          </div>
+        </div>
+      </section>
+
+      <section className="section offer">
+        <div className="wrap offer__grid">
+          <article>
+            <p className="offer__num">I.</p>
+            <h2>Les permanences</h2>
+            <p>
+              Le mercredi et le 4<sup>e</sup> samedi du mois, de 14 h à 17 h : ordinateurs, généathèque de plus de {SITE.actes} d’actes,
+              accès privilège à Geneanet et Filae, logiciels Généatique et Heredis, et toutes nos publications en consultation.
+            </p>
+            <Link href="/agenda" className="link-arrow">Dates et accès</Link>
+          </article>
+          <article>
+            <p className="offer__num">II.</p>
+            <h2>Les publications</h2>
+            <p>
+              La revue <em>Farda</em> trois fois par an, les dictionnaires des familles commune par commune, des monographies et des
+              relevés. Imprimés à la demande, en version papier ou numérique.
+            </p>
+            <Link href="/publications" className="link-arrow">Le catalogue</Link>
+          </article>
+          <article>
+            <p className="offer__num">III.</p>
+            <h2>L’espace membre</h2>
+            <p>
+              Pour les adhérents : la bibliothèque numérique (tous les <em>Farda</em> depuis {SITE.fardaSince}), la base des décès depuis
+              1970 et, bientôt, les recensements et les registres paroissiaux de Cambrai.
+            </p>
+            <Link href="/espace-membre" className="link-arrow">Accéder à mon espace</Link>
+          </article>
+        </div>
+      </section>
+
+      <section className="section section--tinted" id="nouveautes">
+        <div className="wrap">
+          <div className="section-head">
+            <h2>Nouvelles publications</h2>
+            <Link href="/publications" className="link-arrow">Toutes les publications ({BOOKS.length})</Link>
+          </div>
+          <div className="book-grid book-grid--row">
+            {nouveautes().map((b) => (
+              <BookCard key={b.ref} book={b} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap finder">
+          <div>
+            <h2>Votre commune a-t-elle son dictionnaire&nbsp;?</h2>
+            <p className="muted">
+              {dicts.length} communes disposent déjà de leur dictionnaire des familles : toutes les biographies des habitants, des registres
+              paroissiaux jusqu’au milieu du XX<sup>e</sup> siècle.
+            </p>
+          </div>
+          <CommuneFinder />
+        </div>
+      </section>
+
+      <section className="section section--tinted">
+        <div className="wrap">
+          <div className="section-head">
+            <h2>Où nous rencontrer</h2>
+            <Link href="/agenda" className="link-arrow">Tout l’agenda</Link>
+          </div>
+          <UpcomingEvents events={manifestations} />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <MemberTeaser />
+        </div>
+      </section>
+
+      <section className="section visit">
+        <div className="wrap visit__grid">
+          <div>
+            <h2>Venir au local</h2>
+            <p>
+              <Icon name="pin" size={18} /> {SITE.local.label}
+              <br />
+              {SITE.local.street}, {SITE.local.city}
+            </p>
+            <p className="muted small">{SITE.local.parking}</p>
+            <p className="muted small">
+              L’accès aux permanences est réservé aux membres à jour de leur cotisation, sur présentation de la carte d’adhérent de l’année
+              en cours. Première visite ? Écrivez-nous, nous vous accueillerons.
+            </p>
+          </div>
+          <div>
+            <h2>Nous écrire</h2>
+            <p>
+              <Icon name="mail" size={18} /> <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+            </p>
+            <p>{SITE.postal.join(', ')}</p>
+            <Link href="/contact" className="btn btn--quiet">Formulaire de contact</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

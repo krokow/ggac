@@ -1,0 +1,2985 @@
+[
+ {
+  "ref": "DF157",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Abancourt",
+  "commune": "Abancourt",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 5591,
+  "period": [
+   1560,
+   1948
+  ],
+  "pages": 373,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF157.jpg"
+ },
+ {
+  "ref": "DF45",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Anneux",
+  "commune": "Anneux",
+  "edition": null,
+  "tome": null,
+  "authors": "Pierre PIETRZAK, Jean DOFFE, Maurice POURPOINT et Gérard DOMISE-PAGNEN",
+  "biographies": 3842,
+  "period": [
+   1600,
+   1937
+  ],
+  "pages": 313,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF45.jpg"
+ },
+ {
+  "ref": "DF15",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Awoingt",
+  "commune": "Awoingt",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 3511,
+  "period": [
+   1628,
+   1936
+  ],
+  "pages": 255,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF15.jpg"
+ },
+ {
+  "ref": "DF124",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Banteux",
+  "commune": "Banteux",
+  "edition": null,
+  "tome": "Tome I (A-K)",
+  "authors": "Jean DOFFE (†",
+  "biographies": 6465,
+  "period": [
+   1560,
+   1945
+  ],
+  "pages": 250,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF124.jpg"
+ },
+ {
+  "ref": "DF125",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Banteux",
+  "commune": "Banteux",
+  "edition": null,
+  "tome": "Tome II (L-Z)",
+  "authors": "Jean DOFFE (†",
+  "biographies": 6465,
+  "period": [
+   1560,
+   1945
+  ],
+  "pages": 268,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF125.jpg"
+ },
+ {
+  "ref": "DF126",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bantouzelle",
+  "commune": "Bantouzelle",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Jean DOFFE (†",
+  "biographies": 7027,
+  "period": [
+   1620,
+   1945
+  ],
+  "pages": 275,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF126.jpg"
+ },
+ {
+  "ref": "DF127",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bantouzelle",
+  "commune": "Bantouzelle",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Jean DOFFE (†",
+  "biographies": 7027,
+  "period": [
+   1620,
+   1945
+  ],
+  "pages": 289,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF127.jpg"
+ },
+ {
+  "ref": "DF92",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Baralle",
+  "commune": "Baralle",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 5543,
+  "period": [
+   1625,
+   1942
+  ],
+  "pages": 404,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF92.jpg"
+ },
+ {
+  "ref": "DF01",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Beaumont-en-Cambrésis",
+  "commune": "Beaumont-en-Cambrésis",
+  "edition": "2e édition",
+  "tome": "Tome I (A-G)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 6289,
+  "period": [
+   1622,
+   1936
+  ],
+  "pages": 235,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF01.jpg"
+ },
+ {
+  "ref": "DF02",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Beaumont-en-Cambrésis",
+  "commune": "Beaumont-en-Cambrésis",
+  "edition": "2e édition",
+  "tome": "Tome II (H-Z)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 6289,
+  "period": [
+   1622,
+   1936
+  ],
+  "pages": 240,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF02.jpg"
+ },
+ {
+  "ref": "DF11",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Beauvois-en-Cambrésis",
+  "commune": "Beauvois-en-Cambrésis",
+  "edition": "2e édition",
+  "tome": "Tome I (A-D)",
+  "authors": "Gérard BOUBET, Henri GRIÈRE et Gérard DOMISE-PAGNEN",
+  "biographies": 14626,
+  "period": [
+   1600,
+   1934
+  ],
+  "pages": 400,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF11.jpg"
+ },
+ {
+  "ref": "DF16",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bertry",
+  "commune": "Bertry",
+  "edition": "2e édition",
+  "tome": "Tome I (A-E)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 18958,
+  "period": [
+   1600,
+   1940
+  ],
+  "pages": 416,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF16.jpg"
+ },
+ {
+  "ref": "DF17",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bertry",
+  "commune": "Bertry",
+  "edition": "2e édition",
+  "tome": "Tome II (F-K)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 18958,
+  "period": [
+   1600,
+   1940
+  ],
+  "pages": 290,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF17.jpg"
+ },
+ {
+  "ref": "DF18",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bertry",
+  "commune": "Bertry",
+  "edition": "2e édition",
+  "tome": "Tome III (L-M)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 18958,
+  "period": [
+   1600,
+   1940
+  ],
+  "pages": 417,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF18.jpg"
+ },
+ {
+  "ref": "DF79",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bertry",
+  "commune": "Bertry",
+  "edition": "2e édition",
+  "tome": "Tome IV (N-Z)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 18958,
+  "period": [
+   1600,
+   1940
+  ],
+  "pages": 365,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF79.jpg"
+ },
+ {
+  "ref": "DF150",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Béthencourt",
+  "commune": "Béthencourt",
+  "edition": null,
+  "tome": "Tome I (A-K)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 9702,
+  "period": [
+   1625,
+   1947
+  ],
+  "pages": 340,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF150.jpg"
+ },
+ {
+  "ref": "DF151",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Béthencourt",
+  "commune": "Béthencourt",
+  "edition": null,
+  "tome": "Tome II (L-Z)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 9702,
+  "period": [
+   1625,
+   1947
+  ],
+  "pages": 364,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF151.jpg"
+ },
+ {
+  "ref": "DF87",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bévillers",
+  "commune": "Bévillers",
+  "edition": null,
+  "tome": "Tome I (A-K)",
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 7801,
+  "period": [
+   1460,
+   1941
+  ],
+  "pages": 258,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF87.jpg"
+ },
+ {
+  "ref": "DF88",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bévillers",
+  "commune": "Bévillers",
+  "edition": null,
+  "tome": "Tome II (L-Z)",
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 7801,
+  "period": [
+   1460,
+   1941
+  ],
+  "pages": 359,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF88.jpg"
+ },
+ {
+  "ref": "DF58",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Blécourt",
+  "commune": "Blécourt",
+  "edition": null,
+  "tome": null,
+  "authors": "Albert LEMOINE et Gérard DOMISE-PAGNEN",
+  "biographies": 2915,
+  "period": [
+   1615,
+   1938
+  ],
+  "pages": 212,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF58.jpg"
+ },
+ {
+  "ref": "DF20",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bourlon",
+  "commune": "Bourlon",
+  "edition": "2e édition",
+  "tome": "Tome I (A-F)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 11367,
+  "period": [
+   1570,
+   1942
+  ],
+  "pages": 421,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF20.jpg"
+ },
+ {
+  "ref": "DF21",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Bourlon",
+  "commune": "Bourlon",
+  "edition": "2e édition",
+  "tome": "Tome II (G-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 11367,
+  "period": [
+   1570,
+   1942
+  ],
+  "pages": 432,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF21.jpg"
+ },
+ {
+  "ref": "DF67",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Boursies",
+  "commune": "Boursies",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 6494,
+  "period": [
+   1550,
+   1940
+  ],
+  "pages": 429,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF67.jpg"
+ },
+ {
+  "ref": "DF139",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Boussières-en-Cambrésis",
+  "commune": "Boussières-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome I (A-K)",
+  "authors": "Albert LEMOINE et Gérard DOMISE-PAGNEN",
+  "biographies": 5727,
+  "period": [
+   1615,
+   1947
+  ],
+  "pages": 213,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF139.jpg"
+ },
+ {
+  "ref": "DF140",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Boussières-en-Cambrésis",
+  "commune": "Boussières-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome II (L-Z)",
+  "authors": "Albert LEMOINE et Gérard DOMISE-PAGNEN",
+  "biographies": 5727,
+  "period": [
+   1615,
+   1947
+  ],
+  "pages": 251,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF140.jpg"
+ },
+ {
+  "ref": "DF121",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Briastre",
+  "commune": "Briastre",
+  "edition": null,
+  "tome": "Tome I (A-D)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 5883,
+  "period": [
+   1610,
+   1946
+  ],
+  "pages": 223,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF121.jpg"
+ },
+ {
+  "ref": "DF122",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Briastre",
+  "commune": "Briastre",
+  "edition": null,
+  "tome": "Tome II (E-Z)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 5883,
+  "period": [
+   1610,
+   1946
+  ],
+  "pages": 231,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF122.jpg"
+ },
+ {
+  "ref": "DF78",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Buissy",
+  "commune": "Buissy",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 3100,
+  "period": [
+   1600,
+   1940
+  ],
+  "pages": 240,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF78.jpg"
+ },
+ {
+  "ref": "DF55",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cagnoncles",
+  "commune": "Cagnoncles",
+  "edition": null,
+  "tome": null,
+  "authors": "Pierre MÉRIAUX (†",
+  "biographies": 5309,
+  "period": [
+   1500,
+   1938
+  ],
+  "pages": 402,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF55.jpg"
+ },
+ {
+  "ref": "DF49",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cantaing-sur-Escaut",
+  "commune": "Cantaing-sur-Escaut",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Raphaël WIART, Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 5871,
+  "period": [
+   1603,
+   1937
+  ],
+  "pages": 224,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF49.jpg"
+ },
+ {
+  "ref": "DF50",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cantaing-sur-Escaut",
+  "commune": "Cantaing-sur-Escaut",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Raphaël WIART, Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 5871,
+  "period": [
+   1603,
+   1937
+  ],
+  "pages": 226,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF50.jpg"
+ },
+ {
+  "ref": "DF171",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Carnières",
+  "commune": "Carnières",
+  "edition": null,
+  "tome": "Tome I (A-D)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 10805,
+  "period": [
+   1610,
+   1950
+  ],
+  "pages": 332,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF171.jpg"
+ },
+ {
+  "ref": "DF172",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Carnières",
+  "commune": "Carnières",
+  "edition": null,
+  "tome": "Tome II (E-L)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 10805,
+  "period": [
+   1610,
+   1950
+  ],
+  "pages": 321,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF172.jpg"
+ },
+ {
+  "ref": "DF173",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Carnières",
+  "commune": "Carnières",
+  "edition": null,
+  "tome": "Tome III (M-Z)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 10805,
+  "period": [
+   1610,
+   1950
+  ],
+  "pages": 284,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF173.jpg"
+ },
+ {
+  "ref": "DF19",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cattenières",
+  "commune": "Cattenières",
+  "edition": "2e édition",
+  "tome": "Tome I (A-G)",
+  "authors": "Jérôme COYEZ (†",
+  "biographies": 7527,
+  "period": [
+   1520,
+   1948
+  ],
+  "pages": 263,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF19.jpg"
+ },
+ {
+  "ref": "DF156",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cattenières",
+  "commune": "Cattenières",
+  "edition": "2e édition",
+  "tome": "Tome II (H-Z)",
+  "authors": "Jérôme COYEZ (†",
+  "biographies": 7527,
+  "period": [
+   1520,
+   1948
+  ],
+  "pages": 316,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF156.jpg"
+ },
+ {
+  "ref": "DF104",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": "Tome I (A-B)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 338,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF104.jpg"
+ },
+ {
+  "ref": "DF105",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 341,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF105.jpg"
+ },
+ {
+  "ref": "DF106",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 276,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF106.jpg"
+ },
+ {
+  "ref": "DF107",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 409,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF107.jpg"
+ },
+ {
+  "ref": "DF108",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 314,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF108.jpg"
+ },
+ {
+  "ref": "DF109",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": "Tome VI (G-K)",
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 334,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF109.jpg"
+ },
+ {
+  "ref": "DF110",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 430,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF110.jpg"
+ },
+ {
+  "ref": "DF111",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 383,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF111.jpg"
+ },
+ {
+  "ref": "DF112",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 301,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF112.jpg"
+ },
+ {
+  "ref": "DF113",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Caudry",
+  "commune": "Caudry",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 43971,
+  "period": [
+   1470,
+   1944
+  ],
+  "pages": 268,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF113.jpg"
+ },
+ {
+  "ref": "DF103",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cauroir",
+  "commune": "Cauroir",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 5111,
+  "period": [
+   1615,
+   1945
+  ],
+  "pages": 354,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF103.jpg"
+ },
+ {
+  "ref": "DF162",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Cuvillers",
+  "commune": "Cuvillers",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 2369,
+  "period": [
+   1560,
+   1948
+  ],
+  "pages": 206,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF162.jpg"
+ },
+ {
+  "ref": "DF118",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Dehéries",
+  "commune": "Dehéries",
+  "edition": null,
+  "tome": null,
+  "authors": "Vincent CASIEZ, Gérard DOMISE-PAGNEN et Raphaël WIART",
+  "biographies": 670,
+  "period": [
+   1624,
+   1945
+  ],
+  "pages": 92,
+  "pricePaper": 20,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF118.jpg"
+ },
+ {
+  "ref": "DF56",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Doignies",
+  "commune": "Doignies",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 4552,
+  "period": [
+   1520,
+   1938
+  ],
+  "pages": 320,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF56.jpg"
+ },
+ {
+  "ref": "DF97",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Épinoy",
+  "commune": "Épinoy",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 6573,
+  "period": [
+   1568,
+   1944
+  ],
+  "pages": 257,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF97.jpg"
+ },
+ {
+  "ref": "DF98",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Épinoy",
+  "commune": "Épinoy",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 6573,
+  "period": [
+   1568,
+   1944
+  ],
+  "pages": 256,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF98.jpg"
+ },
+ {
+  "ref": "DF62",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": "Tome I (A-B)",
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 341,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF62.jpg"
+ },
+ {
+  "ref": "DF63",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": null,
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 284,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF63.jpg"
+ },
+ {
+  "ref": "DF64",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": "Tome III (D-E)",
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 388,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF64.jpg"
+ },
+ {
+  "ref": "DF65",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": "Tome IV (F-K)",
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 323,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF65.jpg"
+ },
+ {
+  "ref": "DF168",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": "Tome V (L-N)",
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 434,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF168.jpg"
+ },
+ {
+  "ref": "DF169",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Escaudœuvres",
+  "commune": "Escaudœuvres",
+  "edition": null,
+  "tome": "Tome VI (O-Z)",
+  "authors": "Gérard DOMISE-PAGNEN et Didier FRÉMICOURT",
+  "biographies": 19609,
+  "period": [
+   1420,
+   1949
+  ],
+  "pages": 455,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF169.jpg"
+ },
+ {
+  "ref": "DF119",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Esnes",
+  "commune": "Esnes",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 10439,
+  "period": [
+   1590,
+   1945
+  ],
+  "pages": 413,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF119.jpg"
+ },
+ {
+  "ref": "DF120",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Esnes",
+  "commune": "Esnes",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 10439,
+  "period": [
+   1590,
+   1945
+  ],
+  "pages": 379,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF120.jpg"
+ },
+ {
+  "ref": "DF164",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Estourmel",
+  "commune": "Estourmel",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 4626,
+  "period": [
+   1630,
+   1948
+  ],
+  "pages": 344,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF164.jpg"
+ },
+ {
+  "ref": "DF05",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Estrun",
+  "commune": "Estrun",
+  "edition": "2e édition",
+  "tome": "Tome I (A-D)",
+  "authors": "Cécile DUHOUX, Marie-Élise DUHOUX-DUJANCOURT Élisabeth MAIRESSE et Gérard DOMISE-PAGNEN",
+  "biographies": 5990,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 257,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF05.jpg"
+ },
+ {
+  "ref": "DF06",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Estrun",
+  "commune": "Estrun",
+  "edition": "2e édition",
+  "tome": "Tome II (E-Z)",
+  "authors": "Cécile DUHOUX, Marie-Élise DUHOUX-DUJANCOURT Élisabeth MAIRESSE et Gérard DOMISE-PAGNEN",
+  "biographies": 5990,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 239,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF06.jpg"
+ },
+ {
+  "ref": "DF96",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Eswars",
+  "commune": "Eswars",
+  "edition": null,
+  "tome": null,
+  "authors": "Daniel VÉREZ, Albert LEMOINE et Gérard DOMISE-PAGNEN",
+  "biographies": 3646,
+  "period": [
+   1620,
+   1942
+  ],
+  "pages": 259,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF96.jpg"
+ },
+ {
+  "ref": "DF29",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Flesquières",
+  "commune": "Flesquières",
+  "edition": "2e édition",
+  "tome": "Tome I (A-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 5987,
+  "period": [
+   1416,
+   1941
+  ],
+  "pages": 284,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF29.jpg"
+ },
+ {
+  "ref": "DF80",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Flesquières",
+  "commune": "Flesquières",
+  "edition": "2e édition",
+  "tome": "Tome II (H-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 5987,
+  "period": [
+   1416,
+   1941
+  ],
+  "pages": 249,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF80.jpg"
+ },
+ {
+  "ref": "DF23",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-au-Pire",
+  "commune": "Fontaine-au-Pire",
+  "edition": "2e édition",
+  "tome": "Tome I (A-D)",
+  "authors": "Henri GRIÈRE, Gérard BOUBET et Gérard DOMISE-PAGNEN",
+  "biographies": 12515,
+  "period": [
+   1600,
+   1936
+  ],
+  "pages": 335,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF23.jpg"
+ },
+ {
+  "ref": "DF24",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-au-Pire",
+  "commune": "Fontaine-au-Pire",
+  "edition": "2e édition",
+  "tome": "Tome II (E-L)",
+  "authors": "Henri GRIÈRE, Gérard BOUBET et Gérard DOMISE-PAGNEN",
+  "biographies": 12515,
+  "period": [
+   1600,
+   1936
+  ],
+  "pages": 347,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF24.jpg"
+ },
+ {
+  "ref": "DF31",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-au-Pire",
+  "commune": "Fontaine-au-Pire",
+  "edition": "2e édition",
+  "tome": "Tome III (M-Z)",
+  "authors": "Henri GRIÈRE, Gérard BOUBET et Gérard DOMISE-PAGNEN",
+  "biographies": 12515,
+  "period": [
+   1600,
+   1936
+  ],
+  "pages": 282,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF31.jpg"
+ },
+ {
+  "ref": "DF36",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-Notre-Dame",
+  "commune": "Fontaine-Notre-Dame",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 13815,
+  "period": [
+   1446,
+   1936
+  ],
+  "pages": 279,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF36.jpg"
+ },
+ {
+  "ref": "DF37",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-Notre-Dame",
+  "commune": "Fontaine-Notre-Dame",
+  "edition": null,
+  "tome": "Tome II (D-K)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 13815,
+  "period": [
+   1446,
+   1936
+  ],
+  "pages": 391,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF37.jpg"
+ },
+ {
+  "ref": "DF38",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fontaine-Notre-Dame",
+  "commune": "Fontaine-Notre-Dame",
+  "edition": null,
+  "tome": "Tome III (L-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 13815,
+  "period": [
+   1446,
+   1936
+  ],
+  "pages": 361,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF38.jpg"
+ },
+ {
+  "ref": "DF177",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Fressies",
+  "commune": "Fressies",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 5340,
+  "period": [
+   1360,
+   1950
+  ],
+  "pages": 386,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF177.jpg"
+ },
+ {
+  "ref": "DF141",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gonnelieu",
+  "commune": "Gonnelieu",
+  "edition": null,
+  "tome": "Tome I (A-K)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 6322,
+  "period": [
+   1630,
+   1947
+  ],
+  "pages": 269,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF141.jpg"
+ },
+ {
+  "ref": "DF142",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gonnelieu",
+  "commune": "Gonnelieu",
+  "edition": null,
+  "tome": "Tome II (L-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 6322,
+  "period": [
+   1630,
+   1947
+  ],
+  "pages": 258,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF142.jpg"
+ },
+ {
+  "ref": "DF07",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouy-Saint-André",
+  "commune": "Gouy-Saint-André",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 8258,
+  "period": [
+   1599,
+   1905
+  ],
+  "pages": 262,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF07.jpg"
+ },
+ {
+  "ref": "DF08",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouy-Saint-André",
+  "commune": "Gouy-Saint-André",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 8258,
+  "period": [
+   1599,
+   1905
+  ],
+  "pages": 252,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF08.jpg"
+ },
+ {
+  "ref": "DF158",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouzeaucourt",
+  "commune": "Gouzeaucourt",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 17453,
+  "period": [
+   1600,
+   1948
+  ],
+  "pages": 416,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF158.jpg"
+ },
+ {
+  "ref": "DF159",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouzeaucourt",
+  "commune": "Gouzeaucourt",
+  "edition": null,
+  "tome": "Tome II (D-G)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 17453,
+  "period": [
+   1600,
+   1948
+  ],
+  "pages": 453,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF159.jpg"
+ },
+ {
+  "ref": "DF160",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouzeaucourt",
+  "commune": "Gouzeaucourt",
+  "edition": null,
+  "tome": "Tome III (H-M)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 17453,
+  "period": [
+   1600,
+   1948
+  ],
+  "pages": 443,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF160.jpg"
+ },
+ {
+  "ref": "DF161",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Gouzeaucourt",
+  "commune": "Gouzeaucourt",
+  "edition": null,
+  "tome": "Tome IV (N-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 17453,
+  "period": [
+   1600,
+   1948
+  ],
+  "pages": 311,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF161.jpg"
+ },
+ {
+  "ref": "DF136",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Graincourt-lès-Havrincourt",
+  "commune": "Graincourt-lès-Havrincourt",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 11730,
+  "period": [
+   1530,
+   1947
+  ],
+  "pages": 275,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF136.jpg"
+ },
+ {
+  "ref": "DF137",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Graincourt-lès-Havrincourt",
+  "commune": "Graincourt-lès-Havrincourt",
+  "edition": null,
+  "tome": "Tome II (D-K)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 11730,
+  "period": [
+   1530,
+   1947
+  ],
+  "pages": 327,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF137.jpg"
+ },
+ {
+  "ref": "DF138",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Graincourt-lès-Havrincourt",
+  "commune": "Graincourt-lès-Havrincourt",
+  "edition": null,
+  "tome": "Tome III (L-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 11730,
+  "period": [
+   1530,
+   1947
+  ],
+  "pages": 442,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF138.jpg"
+ },
+ {
+  "ref": "DF170",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Haucourt-en-Cambrésis",
+  "commune": "Haucourt-en-Cambrésis",
+  "edition": null,
+  "tome": null,
+  "authors": "Patrice GUINET, Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 4153,
+  "period": [
+   1590,
+   1945
+  ],
+  "pages": 347,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF170.jpg"
+ },
+ {
+  "ref": "DF117",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Hendecourt-lès-Cagnicourt",
+  "commune": "Hendecourt-lès-Cagnicourt",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 5435,
+  "period": [
+   1620,
+   1943
+  ],
+  "pages": 387,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF117.jpg"
+ },
+ {
+  "ref": "DF74",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Hermies",
+  "commune": "Hermies",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 16757,
+  "period": [
+   1614,
+   1940
+  ],
+  "pages": 442,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF74.jpg"
+ },
+ {
+  "ref": "DF75",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Hermies",
+  "commune": "Hermies",
+  "edition": null,
+  "tome": "Tome II (D-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 16757,
+  "period": [
+   1614,
+   1940
+  ],
+  "pages": 413,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF75.jpg"
+ },
+ {
+  "ref": "DF76",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Hermies",
+  "commune": "Hermies",
+  "edition": null,
+  "tome": "Tome III (H-N)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 16757,
+  "period": [
+   1614,
+   1940
+  ],
+  "pages": 317,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF76.jpg"
+ },
+ {
+  "ref": "DF77",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Hermies",
+  "commune": "Hermies",
+  "edition": null,
+  "tome": "Tome IV (O-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 16757,
+  "period": [
+   1614,
+   1940
+  ],
+  "pages": 347,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF77.jpg"
+ },
+ {
+  "ref": "DF32",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnechy",
+  "commune": "Honnechy",
+  "edition": "2e édition",
+  "tome": "Tome I (A-K)",
+  "authors": "Jacky FOUBERT, Christian LEMAÎTRE et Gérard DOMISE-PAGNEN",
+  "biographies": 8330,
+  "period": [
+   1612,
+   1936
+  ],
+  "pages": 307,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF32.jpg"
+ },
+ {
+  "ref": "DF33",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnechy",
+  "commune": "Honnechy",
+  "edition": "2e édition",
+  "tome": "Tome II (L-Z)",
+  "authors": "Jacky FOUBERT, Christian LEMAÎTRE et Gérard DOMISE-PAGNEN",
+  "biographies": 8330,
+  "period": [
+   1612,
+   1936
+  ],
+  "pages": 307,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF33.jpg"
+ },
+ {
+  "ref": "DF152",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnecourt-sur-Escaut",
+  "commune": "Honnecourt-sur-Escaut",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 12367,
+  "period": [
+   1605,
+   1947
+  ],
+  "pages": 273,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF152.jpg"
+ },
+ {
+  "ref": "DF153",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnecourt-sur-Escaut",
+  "commune": "Honnecourt-sur-Escaut",
+  "edition": null,
+  "tome": "Tome II (D-F)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 12367,
+  "period": [
+   1605,
+   1947
+  ],
+  "pages": 286,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF153.jpg"
+ },
+ {
+  "ref": "DF154",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnecourt-sur-Escaut",
+  "commune": "Honnecourt-sur-Escaut",
+  "edition": null,
+  "tome": "Tome III (G-M)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 12367,
+  "period": [
+   1605,
+   1947
+  ],
+  "pages": 330,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF154.jpg"
+ },
+ {
+  "ref": "DF155",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Honnecourt-sur-Escaut",
+  "commune": "Honnecourt-sur-Escaut",
+  "edition": null,
+  "tome": "Tome IV (N-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 12367,
+  "period": [
+   1605,
+   1947
+  ],
+  "pages": 345,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF155.jpg"
+ },
+ {
+  "ref": "DF13",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Inchy",
+  "commune": "Inchy",
+  "edition": "2e édition",
+  "tome": "Tome I (A-K)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 9872,
+  "period": [
+   1602,
+   1938
+  ],
+  "pages": 379,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF13.jpg"
+ },
+ {
+  "ref": "DF30",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Lebucquière",
+  "commune": "Lebucquière",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 4465,
+  "period": [
+   1594,
+   1936
+  ],
+  "pages": 332,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF30.jpg"
+ },
+ {
+  "ref": "DF174",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Marbaix",
+  "commune": "Marbaix",
+  "edition": null,
+  "tome": null,
+  "authors": "Gérard DOMISE-PAGNEN",
+  "biographies": 5709,
+  "period": [
+   1420,
+   1950
+  ],
+  "pages": 387,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF174.jpg"
+ },
+ {
+  "ref": "DF57",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Maurois",
+  "commune": "Maurois",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 4875,
+  "period": [
+   1646,
+   1938
+  ],
+  "pages": 332,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF57.jpg"
+ },
+ {
+  "ref": "DF175",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Mazinghien",
+  "commune": "Mazinghien",
+  "edition": null,
+  "tome": "Tome I (A-H)",
+  "authors": "Élisabeth MAIRESSE et Gérard DOMISE-PAGNEN",
+  "biographies": 6233,
+  "period": [
+   1642,
+   1949
+  ],
+  "pages": 248,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF175.jpg"
+ },
+ {
+  "ref": "DF176",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Mazinghien",
+  "commune": "Mazinghien",
+  "edition": null,
+  "tome": "Tome II (I-Z)",
+  "authors": "Élisabeth MAIRESSE et Gérard DOMISE-PAGNEN",
+  "biographies": 6233,
+  "period": [
+   1642,
+   1949
+  ],
+  "pages": 283,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": null
+ },
+ {
+  "ref": "DF35",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Mœuvres",
+  "commune": "Mœuvres",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 5128,
+  "period": [
+   1604,
+   1936
+  ],
+  "pages": 368,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF35.jpg"
+ },
+ {
+  "ref": "DF134",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Naves",
+  "commune": "Naves",
+  "edition": null,
+  "tome": "Tome I (A-F)",
+  "authors": "Gérard DOMISE-PAGNEN",
+  "biographies": 6895,
+  "period": [
+   1515,
+   1946
+  ],
+  "pages": 268,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF134.jpg"
+ },
+ {
+  "ref": "DF135",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Naves",
+  "commune": "Naves",
+  "edition": null,
+  "tome": "Tome II (G-Z)",
+  "authors": "Gérard DOMISE-PAGNEN",
+  "biographies": 6895,
+  "period": [
+   1515,
+   1946
+  ],
+  "pages": 241,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF135.jpg"
+ },
+ {
+  "ref": "DF28",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Niergnies",
+  "commune": "Niergnies",
+  "edition": null,
+  "tome": null,
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 3555,
+  "period": [
+   1608,
+   1934
+  ],
+  "pages": 326,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF28.jpg"
+ },
+ {
+  "ref": "DF43",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Noyelles-sur-Escaut",
+  "commune": "Noyelles-sur-Escaut",
+  "edition": null,
+  "tome": "Tome I (A-F)",
+  "authors": "Pierre PIETRZAK, Jean DOFFE et Gérard DOMISE-PAGNEN",
+  "biographies": 6323,
+  "period": [
+   1600,
+   1937
+  ],
+  "pages": 281,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF43.jpg"
+ },
+ {
+  "ref": "DF44",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Noyelles-sur-Escaut",
+  "commune": "Noyelles-sur-Escaut",
+  "edition": null,
+  "tome": "Tome II (G-Z)",
+  "authors": "Pierre PIETRZAK, Jean DOFFE et Gérard DOMISE-PAGNEN",
+  "biographies": 6323,
+  "period": [
+   1600,
+   1937
+  ],
+  "pages": 284,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF44.jpg"
+ },
+ {
+  "ref": "DF123",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles d'Ors",
+  "commune": "Ors",
+  "edition": null,
+  "tome": null,
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 5756,
+  "period": [
+   1647,
+   1945
+  ],
+  "pages": 376,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF123.jpg"
+ },
+ {
+  "ref": "DF81",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Pronville-en-Artois",
+  "commune": "Pronville-en-Artois",
+  "edition": null,
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 5356,
+  "period": [
+   1610,
+   1940
+  ],
+  "pages": 414,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF81.jpg"
+ },
+ {
+  "ref": "DF25",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Proville",
+  "commune": "Proville",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Chantal ILLES-DEVAUX, Jean-Claude DEFER et Gérard DOMISE-PAGNEN",
+  "biographies": 5496,
+  "period": [
+   1575,
+   1939
+  ],
+  "pages": 341,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF25.jpg"
+ },
+ {
+  "ref": "DF47",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Quéant",
+  "commune": "Quéant",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 7751,
+  "period": [
+   1605,
+   1937
+  ],
+  "pages": 349,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF47.jpg"
+ },
+ {
+  "ref": "DF48",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Quéant",
+  "commune": "Quéant",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 7751,
+  "period": [
+   1605,
+   1937
+  ],
+  "pages": 312,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF48.jpg"
+ },
+ {
+  "ref": "DF51",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Raillencourt-Sainte-Olle",
+  "commune": "Raillencourt-Sainte-Olle",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 8045,
+  "period": [
+   1600,
+   1934
+  ],
+  "pages": 331,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF51.jpg"
+ },
+ {
+  "ref": "DF52",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Raillencourt-Sainte-Olle",
+  "commune": "Raillencourt-Sainte-Olle",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 8045,
+  "period": [
+   1600,
+   1934
+  ],
+  "pages": 354,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF52.jpg"
+ },
+ {
+  "ref": "DF26",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Ramillies",
+  "commune": "Ramillies",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Didier FRÉMICOURT, Albert LEMOINE, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 4164,
+  "period": [
+   1610,
+   1941
+  ],
+  "pages": 269,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF26.jpg"
+ },
+ {
+  "ref": "DF163",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Reumont",
+  "commune": "Reumont",
+  "edition": null,
+  "tome": null,
+  "authors": "Jacky FOUBERT et Gérard DOMISE-PAGNEN",
+  "biographies": 4567,
+  "period": [
+   1648,
+   1948
+  ],
+  "pages": 331,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF163.jpg"
+ },
+ {
+  "ref": "DF133",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Ribécourt-la-Tour",
+  "commune": "Ribécourt-la-Tour",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-François DUCHATELLE, Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 4809,
+  "period": [
+   1595,
+   1946
+  ],
+  "pages": 378,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF133.jpg"
+ },
+ {
+  "ref": "DF114",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rieux-en-Cambrésis",
+  "commune": "Rieux-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Jean-Pierre MICHAUT et Gérard DOMISE-PAGNEN",
+  "biographies": 13048,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 300,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF114.jpg"
+ },
+ {
+  "ref": "DF115",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rieux-en-Cambrésis",
+  "commune": "Rieux-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome II (D-K)",
+  "authors": "Jean-Pierre MICHAUT et Gérard DOMISE-PAGNEN",
+  "biographies": 13048,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 354,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF115.jpg"
+ },
+ {
+  "ref": "DF116",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rieux-en-Cambrésis",
+  "commune": "Rieux-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome III (L-Z)",
+  "authors": "Jean-Pierre MICHAUT et Gérard DOMISE-PAGNEN",
+  "biographies": 13048,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 396,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF116.jpg"
+ },
+ {
+  "ref": "DF59",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rumilly-en-Cambrésis",
+  "commune": "Rumilly-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Daniel NORMAND, Jean DOFFE et Gérard DOMISE-PAGNEN",
+  "biographies": 13318,
+  "period": [
+   1480,
+   1939
+  ],
+  "pages": 371,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF59.jpg"
+ },
+ {
+  "ref": "DF60",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rumilly-en-Cambrésis",
+  "commune": "Rumilly-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome II (D-L)",
+  "authors": "Daniel NORMAND, Jean DOFFE et Gérard DOMISE-PAGNEN",
+  "biographies": 13318,
+  "period": [
+   1480,
+   1939
+  ],
+  "pages": 433,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": null
+ },
+ {
+  "ref": "DF61",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Rumilly-en-Cambrésis",
+  "commune": "Rumilly-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome III (M-Z)",
+  "authors": "Daniel NORMAND, Jean DOFFE et Gérard DOMISE-PAGNEN",
+  "biographies": 13318,
+  "period": [
+   1480,
+   1939
+  ],
+  "pages": 361,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": null
+ },
+ {
+  "ref": "DF53",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sailly-lez-Cambrai",
+  "commune": "Sailly-lez-Cambrai",
+  "edition": null,
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 4180,
+  "period": [
+   1616,
+   1934
+  ],
+  "pages": 322,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF53.jpg"
+ },
+ {
+  "ref": "DF22",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sains-lès-Marquion",
+  "commune": "Sains-lès-Marquion",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 4248,
+  "period": [
+   1570,
+   1941
+  ],
+  "pages": 350,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF22.jpg"
+ },
+ {
+  "ref": "DF143",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai",
+  "commune": "Saint-Hilaire-lez-Cambrai",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Jean-Jacques CARREZ et Gérard DOMISE-PAGNEN",
+  "biographies": 14475,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 249,
+  "pricePaper": 25,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF143.jpg"
+ },
+ {
+  "ref": "DF144",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai",
+  "commune": "Saint-Hilaire-lez-Cambrai",
+  "edition": null,
+  "tome": "Tome II (D-G)",
+  "authors": "Jean-Jacques CARREZ et Gérard DOMISE-PAGNEN",
+  "biographies": 14475,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 262,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF144.jpg"
+ },
+ {
+  "ref": "DF145",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai",
+  "commune": "Saint-Hilaire-lez-Cambrai",
+  "edition": null,
+  "tome": "Tome III (H-M)",
+  "authors": "Jean-Jacques CARREZ et Gérard DOMISE-PAGNEN",
+  "biographies": 14475,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 454,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF145.jpg"
+ },
+ {
+  "ref": "DF146",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Hilaire-lez-Cambrai",
+  "commune": "Saint-Hilaire-lez-Cambrai",
+  "edition": null,
+  "tome": "Tome IV (N-Z)",
+  "authors": "Jean-Jacques CARREZ et Gérard DOMISE-PAGNEN",
+  "biographies": 14475,
+  "period": [
+   1600,
+   1947
+  ],
+  "pages": 336,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF146.jpg"
+ },
+ {
+  "ref": "DF147",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Vaast-en-Cambrésis",
+  "commune": "Saint-Vaast-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome I (A-E)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 11650,
+  "period": [
+   1610,
+   1947
+  ],
+  "pages": 366,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF147.jpg"
+ },
+ {
+  "ref": "DF148",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Vaast-en-Cambrésis",
+  "commune": "Saint-Vaast-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome II (F-L)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 11650,
+  "period": [
+   1610,
+   1947
+  ],
+  "pages": 320,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF148.jpg"
+ },
+ {
+  "ref": "DF149",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Saint-Vaast-en-Cambrésis",
+  "commune": "Saint-Vaast-en-Cambrésis",
+  "edition": null,
+  "tome": "Tome III (M-Z)",
+  "authors": "Louis PLOUQUET et Gérard DOMISE-PAGNEN",
+  "biographies": 11650,
+  "period": [
+   1610,
+   1947
+  ],
+  "pages": 323,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF149.jpg"
+ },
+ {
+  "ref": "DF54",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sancourt",
+  "commune": "Sancourt",
+  "edition": null,
+  "tome": null,
+  "authors": "Albert LEMOINE, Geneviève ROULIN et Gérard DOMISE-PAGNEN",
+  "biographies": 3080,
+  "period": [
+   1600,
+   1938
+  ],
+  "pages": 210,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF54.jpg"
+ },
+ {
+  "ref": "DF93",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sauchy-Cauchy",
+  "commune": "Sauchy-Cauchy",
+  "edition": null,
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 5656,
+  "period": [
+   1617,
+   1942
+  ],
+  "pages": 426,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF93.jpg"
+ },
+ {
+  "ref": "DF94",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sauchy-Lestrée",
+  "commune": "Sauchy-Lestrée",
+  "edition": null,
+  "tome": "Tome I (A-G)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 6648,
+  "period": [
+   1575,
+   1942
+  ],
+  "pages": 285,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF94.jpg"
+ },
+ {
+  "ref": "DF95",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Sauchy-Lestrée",
+  "commune": "Sauchy-Lestrée",
+  "edition": null,
+  "tome": "Tome II (H-Z)",
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 6648,
+  "period": [
+   1575,
+   1942
+  ],
+  "pages": 288,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF95.jpg"
+ },
+ {
+  "ref": "DF39",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Thun-L'Évêque",
+  "commune": "Thun-L'Évêque",
+  "edition": null,
+  "tome": null,
+  "authors": "Daniel VÉREZ, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 5771,
+  "period": [
+   1625,
+   1936
+  ],
+  "pages": 366,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF39.jpg"
+ },
+ {
+  "ref": "DF03",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Thun-Saint-Martin",
+  "commune": "Thun-Saint-Martin",
+  "edition": "2e édition",
+  "tome": "Tome I (A-G)",
+  "authors": "Daniel VÉREZ, André HOURIEZ, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 6360,
+  "period": [
+   1606,
+   1937
+  ],
+  "pages": 290,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF03.jpg"
+ },
+ {
+  "ref": "DF04",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Thun-Saint-Martin",
+  "commune": "Thun-Saint-Martin",
+  "edition": "2e édition",
+  "tome": "Tome II (H-Z)",
+  "authors": "Daniel VÉREZ, André HOURIEZ, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 6360,
+  "period": [
+   1606,
+   1937
+  ],
+  "pages": 303,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF04.jpg"
+ },
+ {
+  "ref": "DF42",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Trescault",
+  "commune": "Trescault",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Jean-François DUCHATELLE et Gérard DOMISE-PAGNEN",
+  "biographies": 3504,
+  "period": [
+   1625,
+   1940
+  ],
+  "pages": 302,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF42.jpg"
+ },
+ {
+  "ref": "DF100",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Troisvilles",
+  "commune": "Troisvilles",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 13036,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 344,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF100.jpg"
+ },
+ {
+  "ref": "DF101",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Troisvilles",
+  "commune": "Troisvilles",
+  "edition": null,
+  "tome": "Tome II (D-K)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 13036,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 312,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF101.jpg"
+ },
+ {
+  "ref": "DF102",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Troisvilles",
+  "commune": "Troisvilles",
+  "edition": null,
+  "tome": "Tome III (L-Z)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 13036,
+  "period": [
+   1580,
+   1945
+  ],
+  "pages": 379,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF102.jpg"
+ },
+ {
+  "ref": "DF34",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Vélu",
+  "commune": "Vélu",
+  "edition": "2e édition",
+  "tome": null,
+  "authors": "Éveline MERCIER et Gérard DOMISE-PAGNEN",
+  "biographies": 3623,
+  "period": [
+   1638,
+   1936
+  ],
+  "pages": 263,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF34.jpg"
+ },
+ {
+  "ref": "DF89",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Viesly",
+  "commune": "Viesly",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 18102,
+  "period": [
+   1560,
+   1942
+  ],
+  "pages": 400,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF89.jpg"
+ },
+ {
+  "ref": "DF90",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Viesly",
+  "commune": "Viesly",
+  "edition": null,
+  "tome": "Tome II (D-K)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 18102,
+  "period": [
+   1560,
+   1942
+  ],
+  "pages": 362,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF90.jpg"
+ },
+ {
+  "ref": "DF91",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Viesly",
+  "commune": "Viesly",
+  "edition": null,
+  "tome": "Tome III (L-Z)",
+  "authors": "Daniel HERBIN et Gérard DOMISE-PAGNEN",
+  "biographies": 18102,
+  "period": [
+   1560,
+   1942
+  ],
+  "pages": 418,
+  "pricePaper": 35,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF91.jpg"
+ },
+ {
+  "ref": "DF09",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-en-Cauchies",
+  "commune": "Villers-en-Cauchies",
+  "edition": "2e édition",
+  "tome": "Tome I (A-F)",
+  "authors": "Pierre MÉRIAUX, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 10114,
+  "period": [
+   1500,
+   1949
+  ],
+  "pages": 352,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF09.jpg"
+ },
+ {
+  "ref": "DF10",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-en-Cauchies",
+  "commune": "Villers-en-Cauchies",
+  "edition": "2e édition",
+  "tome": "Tome II (G-Z)",
+  "authors": "Pierre MÉRIAUX, Bernard LESSCHAEVE et Gérard DOMISE-PAGNEN",
+  "biographies": 10114,
+  "period": [
+   1500,
+   1949
+  ],
+  "pages": 378,
+  "pricePaper": 35,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF10.jpg"
+ },
+ {
+  "ref": "DF130",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-Guislain",
+  "commune": "Villers-Guislain",
+  "edition": null,
+  "tome": "Tome I (A-C)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 10309,
+  "period": [
+   1600,
+   1945
+  ],
+  "pages": 259,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF130.jpg"
+ },
+ {
+  "ref": "DF131",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-Guislain",
+  "commune": "Villers-Guislain",
+  "edition": null,
+  "tome": "Tome II (D-L)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 10309,
+  "period": [
+   1600,
+   1945
+  ],
+  "pages": 338,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF131.jpg"
+ },
+ {
+  "ref": "DF132",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-Guislain",
+  "commune": "Villers-Guislain",
+  "edition": null,
+  "tome": "Tome III (M-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 10309,
+  "period": [
+   1600,
+   1945
+  ],
+  "pages": 273,
+  "pricePaper": 30,
+  "priceDigital": 15,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF132.jpg"
+ },
+ {
+  "ref": "DF99",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-lès-Cagnicourt",
+  "commune": "Villers-lès-Cagnicourt",
+  "edition": null,
+  "tome": null,
+  "authors": "Jean-Michel FOULON et Gérard DOMISE-PAGNEN",
+  "biographies": 2743,
+  "period": [
+   1615,
+   1945
+  ],
+  "pages": 216,
+  "pricePaper": 25,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF99.jpg"
+ },
+ {
+  "ref": "DF128",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-Plouich",
+  "commune": "Villers-Plouich",
+  "edition": null,
+  "tome": "Tome I (A-F)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 6473,
+  "period": [
+   1611,
+   1945
+  ],
+  "pages": 276,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF128.jpg"
+ },
+ {
+  "ref": "DF129",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Villers-Plouich",
+  "commune": "Villers-Plouich",
+  "edition": null,
+  "tome": "Tome II (G-Z)",
+  "authors": "Pierre PIETRZAK et Gérard DOMISE-PAGNEN",
+  "biographies": 6473,
+  "period": [
+   1611,
+   1945
+  ],
+  "pages": 261,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF129.jpg"
+ },
+ {
+  "ref": "DF46",
+  "collection": "dictionnaires",
+  "title": "Dictionnaire des familles de Wambaix",
+  "commune": "Wambaix",
+  "edition": null,
+  "tome": null,
+  "authors": "Patrice GUINET et Gérard DOMISE-PAGNEN",
+  "biographies": 4577,
+  "period": [
+   1614,
+   1937
+  ],
+  "pages": 318,
+  "pricePaper": 30,
+  "priceDigital": 10,
+  "digitalMembersOnly": true,
+  "cover": "/img/couvertures/DF46.jpg"
+ }
+]
