@@ -43,10 +43,10 @@ export default function Home() {
         </div>
         <div className="wrap">
           <dl className="facts">
-            <div><dt>communes étudiées</dt><dd>{SITE.communes}</dd></div>
-            <div><dt>communes avec leur dictionnaire</dt><dd>{dicts.length}</dd></div>
-            <div><dt>actes numérisés consultables au local</dt><dd>3 M</dd></div>
-            <div><dt>numéros de Farda depuis 1993</dt><dd>101</dd></div>
+            <div><dt>communes étudiées</dt><dd data-count={SITE.communes}>{SITE.communes}</dd></div>
+            <div><dt>communes avec leur dictionnaire</dt><dd data-count={dicts.length}>{dicts.length}</dd></div>
+            <div><dt>actes numérisés consultables au local</dt><dd data-count={3} data-suffix=" M">3 M</dd></div>
+            <div><dt>numéros de Farda depuis 1993</dt><dd data-count={101}>101</dd></div>
           </dl>
         </div>
       </section>

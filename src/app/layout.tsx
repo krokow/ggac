@@ -10,10 +10,12 @@ import '@/styles/ui.css';
 import '@/styles/pages.css';
 import '@/styles/member.css';
 import '@/styles/admin.css';
+import '@/styles/motion.css';
 import { SessionProvider } from '@/lib/session';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { DemoBar } from '@/components/DemoBar';
+import { Motion } from '@/components/Motion';
 import { SITE } from '@/content/site';
 
 export const metadata: Metadata = {
@@ -34,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="contenu">{children}</main>
           <Footer />
           <DemoBar />
+          <Motion />
         </SessionProvider>
       </body>
     </html>
